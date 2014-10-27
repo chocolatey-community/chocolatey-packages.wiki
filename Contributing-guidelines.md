@@ -24,3 +24,18 @@ All packages in this repo should be in conformity with the [official package cre
 To fix an existing Ketarin job, import it into your Ketarin instance, make the fixes and export it again to the same XML job file, then commit.
 
 If you notice that an automatic package in the repository is broken (e.g. e.g. if it’s uninstallable due to an error), proceed as follows:
+
+1. Fix the affected package source files in `automatic/{{packageID}}/*`.
+2. Import the corresponding `{{packageID}}.ketarin.xml` into your Ketarin instance.
+3. The `automatic/_output/{{packageID}}/` folder should not contain a folder named after the version that your Ketarin job will output. If there’s already a folder named after that temporarily rename it, so that chocopkgup can store the output in a new folder.
+4. In Ketarin, highlight the package and select “force download”.
+5. Chocopkgup will then create a folder called `automatic/_output/{{packageID}}/{{version}}`. Rename the version using the [bugfix notation](https://github.com/chocolatey/chocolatey/wiki/CreatePackages#package-fix-version-notation). If for example the broken package has v1.0.0, use 1.0.0.yyyymmdd for the fixed version.
+6. Use the same fixed version in the nuspec file of the package.
+7. Remove the nupkg file and build the package again.
+8. Test the fixed package.
+9. Revert the renamed folder in step 3 to its original name.
+10. Commit and make sure you also check in the fixed version in `_output/{{packageID}}`.
+
+# Self-contained packages
+
+Self-contained packages are packages that include the packaged software in the nupkg instead of downloading it. Do not check in binary files of packaged software into this repository, because it will bloat this repository too much.
