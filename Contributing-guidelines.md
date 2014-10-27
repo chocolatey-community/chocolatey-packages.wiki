@@ -1,0 +1,1 @@
+All packages in this repo should be in conformity with the [official package creation guidelines](https://github.com/chocolatey/chocolatey/wiki/CreatePackages).
