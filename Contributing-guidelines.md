@@ -23,7 +23,7 @@ All packages in this repo should be in conformity with the [official package cre
 
 To fix an existing Ketarin job, import it into your Ketarin instance, make the fixes and export it again to the same XML job file, then commit.
 
-If you notice that an automatic package in the repository is broken (e.g. e.g. if it’s uninstallable due to an error), proceed as follows:
+If you notice that an automatic package in the repository is broken (e.g. if it’s uninstallable due to an error), proceed as follows:
 
 1. Fix the affected package source files in `automatic/{{packageID}}/*`.
 2. Import the corresponding `{{packageID}}.ketarin.xml` into your Ketarin instance.
