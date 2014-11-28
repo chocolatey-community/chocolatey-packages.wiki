@@ -5,6 +5,8 @@ All packages in this repo should be in conformity with the [official package cre
 * Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your favorite editor.
 * Note the part about [character encodings](https://github.com/chocolatey/chocolatey/wiki/CreatePackages#character-encoding) of the official guidelines and make sure you always use UTF-8 for the *.nuspec and *.ps1 files and not any other legacy encodings.
 * Indentation for `*.nuspec` and `*.ps1` files: 2 spaces
+* Keep the package source files clean and remove obsolete or outdated code and unnecessary comments.
+* Comment non-obvious code so that others can inspect the package more easily to understand what it does.
 
 # Package icons
 
