@@ -7,6 +7,7 @@ All packages in this repo should be in conformity with the [official package cre
 * Indentation for `*.nuspec` and `*.ps1` files: 2 spaces
 * Keep the package source files clean and remove obsolete or outdated code and unnecessary comments.
 * Comment non-obvious code so that others can inspect the package more easily to understand what it does.
+* Limit code/script files (e.g. ps1-files) to 100 characters per line (except lines with URLs).
 
 # Package icons
 
