@@ -11,8 +11,13 @@ All packages in this repo should be in conformity with the [official package cre
 
 # Package icons
 
-* When it comes to package icons, follow the package icon guidelines and use http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}} as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where you added the icon. This makes necessary that adding packages to the repository consists of at least two commits (one for adding the icon and another for the iconUrl, using the previous commit hash as part of the iconUrl).
+* Packages added to this repository must have a package icon if one is available.
+* When it comes to package icons, follow the [package icon guidelines](https://github.com/chocolatey/chocolatey/wiki/CreatePackages#package-icon-guidelines).
 * The file name of the icon should be the same as the package ID. If the icon is already available in the repository, use the existing one instead. Don’t put duplicate icons into the repository.
+
+## Optional
+
+* Use http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}} as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where you added the icon. This makes necessary that adding packages to the repository consists of at least two commits (one for adding the icon and another for the iconUrl, using the previous commit hash as part of the iconUrl).
 * Updating icons also requires to update the commit hash in the iconUrl, otherwise it will still point to the older version of the icon.
 
 # Automatic packages
