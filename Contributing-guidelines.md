@@ -52,3 +52,5 @@ Self-contained packages are packages that include the packaged software in the n
 # Desktop automation tool
 
 If the package needs to perform tasks that cannot be done with command line switches, e.g. clicking away a prompt during installation that cannot be suppressed like for example in the [dropbox](https://chocolatey.org/packages/dropbox) package, you can use [AutoHotkey](https://chocolatey.org/packages/autohotkey.portable). Make [autohotkey.portable](https://chocolatey.org/packages/autohotkey.portable) a dependency of the package. Prefer AutoHotkey over [AutoIt](https://chocolatey.org/packages/autoit.commandline), because AutoHotkey is more lightweight, FOSS and more actively developed than AutoIt.
+
+Remember that the desktop automation script must work on every locale available for Windows, so be careful when using strings of text of window in the script that could be different in another language.
