@@ -10,10 +10,22 @@ I haven't figured out how to apply this in Windows yet. I am using Saxon Home Ed
 
 [__ketarin-filter-settings.sh__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-filter-settings.sh)
 
+__Example usage:__
+
+Imagine we have a 'tainted' `ultradefrag.ketarin.xml`. Running `ketarin-filter-settings.sh ultradefrag.ketarin.xml` will generate `ultradefrag.ketarin-fixed.xml`. This is what we want.
+
+```
+$ 
+
+---
+
 If someone exports a lot of jobs in a single file, we can split them into multiple files for single jobs.
 
 [__ketarin-jobs-splitter.sh__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-jobs-splitter.sh)
 
+__Example usage:__
+
+Imagine we have a batch of jobs called `ketarin.xml`. Running `ketarin-jobs-splitter.sh ketarin.xml` will generate single `{{PackageName}}.ketarin.xml` files __in their respective `/automatic/{{PackageName}}/` directories.
 ---
 
 Preferably we need something cross-platform. (python?) Once we figure that out, we can replace the input files with command line arguments or however this is best implemented.
