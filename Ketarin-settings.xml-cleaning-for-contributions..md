@@ -14,9 +14,6 @@ __Example usage:__
 
 Imagine we have a 'tainted' `ultradefrag.ketarin.xml`. Running `ketarin-filter-settings.sh ultradefrag.ketarin.xml` will generate `ultradefrag.ketarin-fixed.xml`. This is what we want.
 
-```
-$ 
-
 ---
 
 If someone exports a lot of jobs in a single file, we can split them into multiple files for single jobs.
