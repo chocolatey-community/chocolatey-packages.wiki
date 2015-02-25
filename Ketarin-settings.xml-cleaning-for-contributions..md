@@ -23,7 +23,7 @@ Imagine we have a 'tainted' `ultradefrag.ketarin.xml`. Running `ketarin-filter-s
 
 ## Splitting multiple jobs
 
-If someone exports a lot of jobs in a single file, we can split them into multiple files for single jobs.
+If someone exports a lot of jobs in a single file - like in the case of [adding @adgellida's packages](https://github.com/chocolatey/chocolatey-coreteampackages/pull/46) - we can split them into multiple files for single jobs.
 
 [__ketarin-jobs-splitter.bat__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-jobs-splitter.bat) (Windows)  
 [__ketarin-jobs-splitter.sh__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-jobs-splitter.sh) (Linux)  
