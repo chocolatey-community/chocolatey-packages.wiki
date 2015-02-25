@@ -12,7 +12,7 @@ People committing autopackages export their package-specific Ketarin `settings.x
 
 These specific settings can be set [in a template](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-template.xsl) so that these settings don't need to be fixed manually. Just apply the `xsl` to the exported `xml` settings in order to get the 'filtered' (AKA fixed) result.
 
-I am using Saxon Home Edition because most other (Windows) tools I found only support `xslt 1.0` and we need `2.0` for the kind of magic we use.
+I am using Saxon Home Edition because most other (Windows) tools I found only support `xslt 1.0` and __we need `xslt 2.0`__ for the kind of magic we use.
 
 [__ketarin-filter-settings.bat__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-filter-settings.bat) (Windows)  
 [__ketarin-filter-settings.sh__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-filter-settings.sh) (Linux)  
