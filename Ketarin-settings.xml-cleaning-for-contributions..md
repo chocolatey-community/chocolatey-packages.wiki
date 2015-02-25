@@ -10,8 +10,8 @@ These specific settings can be set [in a template](https://github.com/chocolatey
 
 I am using Saxon Home Edition because most other (Windows) tools I found only support `xslt 1.0` and we need `2.0` for the kind of magic we use.
 
-[__ketarin-filter-settings.bat__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-filter-settings.bat) (Windows)
-[__ketarin-filter-settings.sh__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-filter-settings.sh) (Linux)
+[__ketarin-filter-settings.bat__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-filter-settings.bat) (Windows)  
+[__ketarin-filter-settings.sh__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-filter-settings.sh) (Linux)  
 
 __Example usage:__
 
@@ -23,8 +23,8 @@ Imagine we have a 'tainted' `ultradefrag.ketarin.xml`. Running `ketarin-filter-s
 
 If someone exports a lot of jobs in a single file, we can split them into multiple files for single jobs.
 
-[__ketarin-jobs-splitter.bat__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-jobs-splitter.bat)
-[__ketarin-jobs-splitter.sh__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-jobs-splitter.sh)
+[__ketarin-jobs-splitter.bat__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-jobs-splitter.bat) (Windows)  
+[__ketarin-jobs-splitter.sh__](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-jobs-splitter.sh) (Linux)  
 
 __Example usage:__
 
