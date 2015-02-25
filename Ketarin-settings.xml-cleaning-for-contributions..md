@@ -4,7 +4,11 @@ This is a stub.
 
 People committing autopackages export their ketarin .xml settings in a certain format. The core team has expressed a certain preference for settings that need to be in a specific* way.
 
-*) [@gep @tomone] you know the details, you can add here.
+* Remove the `Category`
+* Set `TargetPath` to `C:\Chocolatey\_work\`
+* Remove `ExecuteCommand`
+* Remove `HttpReferer`
+* ... (everything else that's in the template)
 
 These specific settings can be set [in a template](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/bin/ketarin-template.xsl) so that these settings don't need to be fixed manually. Just apply the `xsl` to the exported `xml` settings in order to get the 'filtered' (AKA fixed) result.
 
