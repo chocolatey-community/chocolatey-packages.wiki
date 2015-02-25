@@ -1,6 +1,6 @@
 This is a stub.
 
-## Preparing `settings.xml` for Core Team Packages
+## Preparing `settings.xml` for this repo
 
 People committing autopackages export their ketarin .xml settings in a certain format. The core team has expressed a certain preference for settings that need to be in a specific* way.
 
