@@ -2,11 +2,11 @@ This is a stub.
 
 ## Preparing `settings.xml` for this repo
 
-People committing autopackages export their ketarin .xml settings in a certain format. The core team has expressed a certain preference for settings that need to be in a specific* way.
+People committing autopackages export their package-specific Ketarin `settings.xml`, which contains certain values that they used in their own setup. The core team has expressed a certain preference for settings that need to be in a specific way:
 
-* Remove the `Category`
+* Remove `Category`
 * Set `TargetPath` to `C:\Chocolatey\_work\`
-* Remove `ExecuteCommand`
+* Remove `ExecuteCommand`, this is done externally
 * Remove `HttpReferer`
 * ... (everything else that's in the template)
 
