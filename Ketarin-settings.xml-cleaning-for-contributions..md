@@ -1,5 +1,3 @@
-This is a stub.
-
 ## Preparing `settings.xml` for this repo
 
 People committing autopackages export their package-specific Ketarin `settings.xml`, which contains certain values that they used in their own setup. The core team has expressed a certain preference for settings that need to be in a specific way:
