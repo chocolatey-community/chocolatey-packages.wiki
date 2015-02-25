@@ -32,7 +32,7 @@ If someone exports a lot of jobs in a single file, we can split them into multip
 
 __Example usage:__
 
-Imagine we have a batch of jobs called `ketarin.xml`. Running `ketarin-jobs-splitter.sh ketarin.xml` will generate single `{{PackageName}}.ketarin.xml` files __in their respective `/automatic/{{PackageName}}/` directories.
+Imagine we have a batch of jobs called `ketarin.xml`. Running `ketarin-jobs-splitter.sh ketarin.xml` will generate single `{{PackageName}}.ketarin.xml` files __in their respective `/automatic/{{PackageName}}/` directories.__
 
 ---
 
