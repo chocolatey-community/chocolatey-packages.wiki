@@ -2,12 +2,16 @@ All packages in this repo should be in conformity with the [official package cre
 
 # Source Files
 
-* Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your favorite editor.
-* Note the part about [character encodings](https://github.com/chocolatey/chocolatey/wiki/CreatePackages#character-encoding) of the official guidelines and make sure you always use UTF-8 for the `*.nuspec` and `*.ps1` files and not any other legacy encodings.
-* Indentation for `*.nuspec` and `*.ps1` files: 2 spaces
+* See [this guide](https://github.com/chocolatey/choco/wiki/CreatePackagesQuickStart) on how to create packages.
+* Always __use UTF-8__ for the `*.nuspec` and `*.ps1` files. See [character encodings](https://github.com/chocolatey/choco/wiki/CreatePackages#character-encoding).
+* Indentation: 2 spaces
 * Keep the package source files clean and remove obsolete or outdated code and unnecessary comments.
-* Comment non-obvious code so that others can inspect the package more easily to understand what it does.
-* Limit code/script files (e.g. ps1-files) to 100 characters per line (except lines with URLs).
+* Comment non-obvious code so that others can easily understand what it does.
+* Limit script files to 100 characters per line (except lines with URLs).
+
+### Optional
+
+* Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your favorite editor.
 
 # Package icons
 
@@ -15,7 +19,7 @@ All packages in this repo should be in conformity with the [official package cre
 * When it comes to package icons, follow the [package icon guidelines](https://github.com/chocolatey/chocolatey/wiki/CreatePackages#package-icon-guidelines).
 * The file name of the icon should be the same as the package ID. If the icon is already available in the repository, use the existing one instead. Don’t put duplicate icons into the repository.
 
-## Optional
+### Optional
 
 * Use http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}} as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where you added the icon. This makes necessary that adding packages to the repository consists of at least two commits (one for adding the icon and another for the iconUrl, using the previous commit hash as part of the iconUrl).
 * Updating icons also requires to update the commit hash in the iconUrl, otherwise it will still point to the older version of the icon.
@@ -30,7 +34,7 @@ All packages in this repo should be in conformity with the [official package cre
   * `<TargetPath>` should always be `C:\Chocolatey\_work\`.
   * You can use the [`ketarin-filter-settings`](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/bin#preparing-settingsxml-for-this-repo) script to automate there requirements.
 
-## Fixing broken automatic packages
+### Fixing broken automatic packages
 
 To __fix an existing Ketarin job__ for future packages, import it into your Ketarin instance, make the fixes and export it again to the same XML job file, then commit. Changes will come into effect when Ketarin detects a new version of the software is out.
 
