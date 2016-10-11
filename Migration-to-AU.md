@@ -2,7 +2,7 @@ Automatic packages are currently being migrated to [AU framework](https://github
 
 Since multiple developers work on migration, this page provides method of organization between developers so that we don't finish working on the same packages at the same time.
 
-Edit this page to announce that you will pull request particular package in the near future.
+Edit this page to announce that you will pull request particular package in the near future. If the entery becomes stale it will be removed by chocolatey team members.
 
 ## In progress
 
