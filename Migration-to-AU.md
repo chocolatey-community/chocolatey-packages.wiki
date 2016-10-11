@@ -1,5 +1,3 @@
-# Migration to AU
-
 Automatic packages are currently being migrated to [AU framework](https://github.com/majkinetor/au). 
 
 Since multiple developers work on migration, this page provides method of organization between developers so that we don't finish migrating the same packages at the same time.
