@@ -7,3 +7,4 @@ Edit this page to announce that you will pull request particular package in the 
 ## In progress
 
 - [clementine](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/clementine) - [majkinetor](https://github.com/majkinetor) @ 2016-10-11
+- [qBittorrent](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/qBittorrent) - [AdmiringWorm](https://github.com/AdmiringWorm) @ 2016-10-11
