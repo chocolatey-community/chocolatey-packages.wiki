@@ -9,4 +9,8 @@ Edit this page to announce that you will pull request particular package in the 
 | Package Name                                            | Assigned To                   | Start Date | Completion Date |
 |---------------------------------------------------------|-------------------------------|------------|-----------------|
 | [clementine](../../tree/master/automatic/clementine)    | [majkinetor](/majkinetor)     | 2016-10-11 |                 |
-| [wincdemo](../../tree/master/automatic/wincdemu)        | [AdmiringWorm](/AdmiringWorm) | 2016-10-11 |                 |
+
+## Up for Grabs
+| Package Name                                            | Assigned To                   | Start Date | Completion Date |
+|---------------------------------------------------------|-------------------------------|------------|-----------------|
+| [wincdemo](../../tree/master/automatic/wincdemu)        |                               |            |                 |
