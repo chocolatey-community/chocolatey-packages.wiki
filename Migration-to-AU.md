@@ -9,5 +9,4 @@ Edit this page to announce that you will pull request particular package in the 
 | Package Name                                            | Assigned To                   | Start Date | Completion Date |
 |---------------------------------------------------------|-------------------------------|------------|-----------------|
 | [clementine](../../tree/master/automatic/clementine)    | [majkinetor](/majkinetor)     | 2016-10-11 |                 |
-| [qBittorrent](../../tree/master/automatic/qBittorrent)  | [AdmiringWorm](/AdmiringWorm) | 2016-10-11 |2016-10-11 ([#327](../../pull/327))|
 | [wincdemo](../../tree/master/automatic/wincdemu)        | [AdmiringWorm](/AdmiringWorm) | 2016-10-11 |                 |
