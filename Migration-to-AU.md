@@ -14,4 +14,4 @@ Edit this page to announce that you will pull request particular package in the 
 ## Up for Grabs
 | Package Name                                            | Assigned To                   | Start Date | Completion Date |
 |---------------------------------------------------------|-------------------------------|------------|-----------------|
-| [wincdemo](../../tree/master/automatic/wincdemu) ([#335](../issues/335)) |                               |            |                 |
+| [wincdemo](../tree/master/automatic/wincdemu) ([#335](../issues/335)) |                               |            |                 |
