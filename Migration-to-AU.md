@@ -8,8 +8,8 @@ Edit this page to announce that you will pull request particular package in the 
 
 | Package Name                                            | Assigned To                   | Start Date | Completion Date |
 |---------------------------------------------------------|-------------------------------|------------|-----------------|
-| [clementine](../../tree/master/automatic/clementine)    | [majkinetor](/majkinetor)     | 2016-10-11 |                 |
-| [chromium](../../tree/master/automatic/chromium)        | [RedBaron2](/RedBaron2)       | 2016-10-12 |                 |
+| [clementine](../tree/master/automatic/clementine)    | [majkinetor](/majkinetor)     | 2016-10-11 |                 |
+| [chromium](../tree/master/automatic/chromium)        | [RedBaron2](/RedBaron2)       | 2016-10-12 |                 |
 
 ## Up for Grabs
 | Package Name                                            | Assigned To                   | Start Date | Completion Date |
