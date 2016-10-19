@@ -9,8 +9,6 @@ Edit this page to announce that you will pull request particular package in the 
 | Package Name                                         | Assigned To                   | Start Date | Completion Date |
 |------------------------------------------------------|-------------------------------|------------|-----------------|
 | [clementine](../tree/master/automatic/clementine)    | [majkinetor](/majkinetor)     | 2016-10-11 |                 |
-| [chromium](../tree/master/automatic/chromium)        | [RedBaron2](/RedBaron2)       | 2016-10-12 | 2016-10-14      |
-| [tribler](../tree/master/automatic/tribler)          | [AdmiringWorm](/AdmiringWorm) | 2016-10-13 | 2016-10-14      |
 
 ## Up for Grabs
 | Package Name                                            | Assigned To                   | Start Date | Completion Date |
