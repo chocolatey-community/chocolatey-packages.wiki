@@ -8,7 +8,7 @@ Edit this page to announce that you will pull request particular package in the 
 
 | Package Name                                         | Assigned To                   | Start Date | Completion Date |
 |------------------------------------------------------|-------------------------------|------------|-----------------|
-| [codelite](../tree/master/automatic/codelite)        | AdmiringWorm                  | 2016-10-23 |                 |
+| [codelite](../tree/master/automatic/codelite)        | AdmiringWorm                  | 2016-10-23 | 2016-10-23      |
 
 ## Up for Grabs
 | Package Name                                            | Assigned To                   | Start Date | Completion Date |
