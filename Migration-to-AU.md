@@ -8,7 +8,7 @@ Edit this page to announce that you will pull request particular package in the 
 
 | Package Name                                         | Assigned To                   | Start Date | Completion Date |
 |------------------------------------------------------|-------------------------------|------------|-----------------|
-|       |                  |  |       |
+| [gimp](../tree/master/automatic/gimp)                | [AdmiringWorm](/AdmiringWorm) | 2016-10-25 |                 |
 
 ## Up for Grabs
 | Package Name                                            | Assigned To                   | Start Date | Completion Date |
