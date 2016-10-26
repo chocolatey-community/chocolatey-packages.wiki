@@ -9,7 +9,7 @@ Edit this page to announce that you will pull request particular package in the 
 | Package Name                                         | Assigned To                   | Start Date | Completion Date |
 |------------------------------------------------------|-------------------------------|------------|-----------------|
 | [becyicongrabber](../tree/master/automatic/becyicongrabber) | [AdmiringWorm](/AdmiringWorm) |2016-10-25| 2016-10-26 |
-| [unchecky](../tree/master/automatic/unchecky)        | [AdmiringWorm](/AdmiringWorm) | 2016-10-26 |                 |
+| [unchecky](../tree/master/automatic/unchecky)        | [AdmiringWorm](/AdmiringWorm) | 2016-10-26 | 2016-10-27      |
 
 ## Up for Grabs
 | Package Name                                            | Assigned To                   | Start Date | Completion Date |
