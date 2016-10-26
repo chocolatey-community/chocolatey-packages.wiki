@@ -9,7 +9,6 @@ Edit this page to announce that you will pull request particular package in the 
 | Package Name                                         | Assigned To                   | Start Date | Completion Date |
 |------------------------------------------------------|-------------------------------|------------|-----------------|
 | [becyicongrabber](../tree/master/automatic/becyicongrabber) | [AdmiringWorm](/AdmiringWorm) |2016-10-25|            |
-| [gimp](../tree/master/automatic/gimp)                | [AdmiringWorm](/AdmiringWorm) | 2016-10-25 | 2016-10-25      |
 
 ## Up for Grabs
 | Package Name                                            | Assigned To                   | Start Date | Completion Date |
