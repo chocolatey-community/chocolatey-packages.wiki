@@ -8,4 +8,4 @@ Edit this page to announce that you will pull request particular package in the 
 
 | Package Name                                         | Assigned To                   | Start Date | Completion Date |
 |------------------------------------------------------|-------------------------------|------------|-----------------|
-| [blender](../tree/master/automatic/blender)          | [AdmiringWorm](/AdmiringWorm) | 2016-10-28 |                 |
+| [blender](../tree/master/automatic/blender)          | [AdmiringWorm](/AdmiringWorm) | 2016-10-28 | 2016-10-28      |
