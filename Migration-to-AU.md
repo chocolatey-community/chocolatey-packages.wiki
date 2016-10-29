@@ -6,5 +6,5 @@ Edit this page to announce that you will pull request particular package in the 
 
 ## In progress
 
-| Package Name                                         | Assigned To                   | Start Date | Completion Date |
-|------------------------------------------------------|-------------------------------|------------|-----------------|
+| Package Name                                         | Assigned To                   | Start Date |
+|------------------------------------------------------|-------------------------------|------------|
