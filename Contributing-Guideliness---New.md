@@ -2,21 +2,16 @@ This repository presents **the highest package standards**. Please read the foll
 
 All contributors should issue pull request containing single package. In special cases multiple packages per PR can be allowed.
 
-# TOC
+**TOC**
 
-- [1. Packages](#1-packages)
-  - [1.1 Basics](#11-basics)
-  - [1.2 Metadata](#12-metadata)
-  - [1.3 AU Script](#13-au-script)
-  - [1.4 UI Automation](#14-ui-automation)
-  - [1.5 Icons](#15-icons)
-- [2. Source](#2-source)
+    [Packages](#1-packages)              [Basics](#11-basics) - [Metadata](#12-metadata) - [AU Script](#13-au-script) - [UI Automation](#14-ui-automation) - [Icons](#15-icons)  
+    [Source](#2-source)
 
 # 1. Packages
 
 ## 1.1 Basics
 
-1. Conform with the [official package creation guidelines](https://github.com/chocolatey/chocolatey/wiki/CreatePackages).
+1. Conform with the [official package creation guidelines](https://chocolatey.org/docs/create-packages) and take a look at [quick start guide](https://chocolatey.org/docs/CreatePackagesQuickStart) on how to create packages.
 1. Decide if package is **manual or automatic**. Generally, packages without vendor updates for **minimum 3 years** should be considered manual. Automatic packages must use [AU](https://github.com/majkinetor/au) module.
 1. Naming
   * Package root directory should be named **the same as the package Id** with all lower letters.
@@ -76,7 +71,6 @@ Remember the following about the UI automation scripts:
 
 # 2. Source Files
 
-1. See [this guide](https://github.com/chocolatey/choco/wiki/CreatePackagesQuickStart) on how to create packages.
 1. Always __use UTF-8__ for the `*.nuspec` and `*.ps1` files. See [character encodings](https://github.com/chocolatey/choco/wiki/CreatePackages#character-encoding).
 1. Indentation: 4 spaces.
 1. Keep the package source files clean and remove obsolete or outdated code and unnecessary comments.
