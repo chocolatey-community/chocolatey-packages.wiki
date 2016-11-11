@@ -5,8 +5,12 @@ All contributors should issue pull request containing single package. In special
 # TOC
 
 - [1. Packages](#1-packages)
-  - [1.1 Basics](#1-1-basics)
-- [2. Source]
+  - [1.1 Basics](#11-basics)
+  - [1.2 Metadata](#12-metadata)
+  - [1.3 AU Script](#13-au-script)
+  - [1.4 UI Automation](#14-ui-automation)
+  - [1.5 Icons](#15-icons)
+- [2. Source](#2-source)
 
 # 1. Packages
 
