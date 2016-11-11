@@ -1,20 +1,10 @@
 All packages in this repo should be in conformity with the [official package creation guidelines](https://github.com/chocolatey/chocolatey/wiki/CreatePackages).
 
-# 1. Source Files
-
-1. See [this guide](https://github.com/chocolatey/choco/wiki/CreatePackagesQuickStart) on how to create packages.
-1. Always __use UTF-8__ for the `*.nuspec` and `*.ps1` files. See [character encodings](https://github.com/chocolatey/choco/wiki/CreatePackages#character-encoding).
-1. Indentation: 4 spaces.
-1. Keep the package source files clean and remove obsolete or outdated code and unnecessary comments.
-1. Comment non-obvious code so that others can easily understand what it does.
-1. Limit script files to 150 characters per line (except lines with URLs).
-1. Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your favorite editor.
-
-# 2. Packages
+# 1. Packages
 
 All contributors should issue pull request containing single package. In special cases multiple packages per PR can be allowed.
 
-## 2.1 Basics
+## 1.1 Basics
 
 1. Decide if package is **manual or automatic**. Generally, packages without vendor updates for **minimum 3 years** should be considered manual. Automatic packages must use [AU](https://github.com/majkinetor/au) module.
 1. Naming
@@ -26,7 +16,7 @@ All contributors should issue pull request containing single package. In special
 1. If the package doesn't support x64 bit version, do not use `url64bit` and related parameters of `Install-ChocolateyPackage`.
 1. If you created custom helper functions put them all in the `helpers.ps1` to keep installer clean and understandable ([example](c:\work\_chocolatey\chocolatey-coreteampackages\automatic\GoogleChrome\tools)).
 
-## 2.2 Metadata
+## 1.2 Metadata
 
 1. Make sure the following metadata is present and correct (unless it doesn't apply): `projectSourceUrl`, `docsUrl`, `bugTrackerUrl`, `releaseNotes`.
 1. `packageSourceUrl` **must not point to the repository root** but to the package root directory.
@@ -48,13 +38,13 @@ All contributors should issue pull request containing single package. In special
   | `Notes` | with any special information to the user|
   | `Parameters` | with the list of all package parameters if they are present|
 
-## 2.3 AU Script
+## 1.3 AU Script
 
 Create AU `./update.ps1` script for each automatic package.
 
 1. If you use `Invoke-WebRequest` to download a web page, try to use `UseBasicParsing` if possible. Otherwise, the script will require IE engine installed on Windows Server used to run the updater and may also break due to the _accept cookie_ popup (see [#382](https://github.com/chocolatey/chocolatey-coreteampackages/issues/382)).
 
-## 2.4 UI Automation
+## 1.4 UI Automation
 
 Some installers do not provide silent arguments and can be difficult to automate.
 
@@ -64,11 +54,18 @@ Remember the following about the UI automation scripts:
 1. It must work on every locale available for Windows, so be careful when using strings of text of window in the script that could be different in another language.
 1. Do not create brittle scripts that work only when user doesn't interfer. All script elements should be as precise as possible - for instance, instead of using [Send](https://autohotkey.com/docs/commands/Send.htm) function which will work correctly only if the desired window is active, use [ControlSend](https://autohotkey.com/docs/commands/ControlSend.htm) which doesn't require window activation or use [BlockInput](https://autohotkey.com/docs/commands/BlockInput.htm) for short period of time.
 
-
-## 2.5 Icons
+## 1.5 Icons
 
 1. Follow the [package icon guidelines](https://github.com/chocolatey/chocolatey/wiki/CreatePackages#package-icon-guidelines).
 * Use http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}} as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where you added the icon. This makes necessary that adding packages to the repository consists of at least two commits (one for adding the icon and another for the iconUrl, using the previous commit hash as part of the iconUrl.
 1. Updating icons also requires to update the commit hash in the iconUrl, otherwise it will still point to the older version of the icon.
 
+# 2. Source Files
 
+1. See [this guide](https://github.com/chocolatey/choco/wiki/CreatePackagesQuickStart) on how to create packages.
+1. Always __use UTF-8__ for the `*.nuspec` and `*.ps1` files. See [character encodings](https://github.com/chocolatey/choco/wiki/CreatePackages#character-encoding).
+1. Indentation: 4 spaces.
+1. Keep the package source files clean and remove obsolete or outdated code and unnecessary comments.
+1. Comment non-obvious code so that others can easily understand what it does.
+1. Limit script files to 150 characters per line (except lines with URLs).
+1. Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your favorite editor.
