@@ -71,7 +71,7 @@ Remember the following about the UI automation scripts:
 
 # 2. Source Files
 
-1. Always __use UTF-8__ for the `*.nuspec` and `*.ps1` files. See [character encodings](https://github.com/chocolatey/choco/wiki/CreatePackages#character-encoding).
+1. Always __use UTF-8__ for the `*.nuspec` and `*.ps1` files. See [character encodings](https://chocolatey.org/docs/create-packagess#character-encoding).
 1. Indentation: 4 spaces.
 1. Keep the package source files clean and remove obsolete or outdated code and unnecessary comments.
 1. Comment non-obvious code so that others can easily understand what it does.
