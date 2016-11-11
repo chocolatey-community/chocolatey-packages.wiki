@@ -2,8 +2,6 @@ This repository presents **the latest and highest package standards**. Please re
 
 All contributors should issue pull request containing single package. In special cases multiple packages per PR can be allowed.
 
-**TOC**
-
     [Packages](#1-packages)              [Basics](#11-basics) - [Metadata](#12-metadata) - [AU Script](#13-au-script) - [UI Automation](#14-ui-automation) - [Icons](#15-icons)  
     [Source Files](#2-source-files)
 
