@@ -17,7 +17,7 @@ All contributors should issue pull request containing single package. In special
   * Package root directory should be named **the same as the package Id** with all lower letters.
   * Package nuspec file should be named **the same as the package directory**.
 1. Do not generally check in **binary files** of packaged software into this repository, because it will bloat this repository too much. So called _internalized_ packages include the packaged software directly in the nupkg instead of downloading it.
-1. Packages **must have an icon** if one is available which must be named the same as the package which is placed in the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/icons) directory.
+1. Packages **must have an icon** if one is available. The icon must be named the same as the package and is placed in the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/icons) directory.
 1. Packages should **support multiple versions** if possible - do not use URLs that are not version specific as they will install wrong version when user provides `--version` parameter to `choco install`. If this is not possible, add a note that package doesn't support multiple versions.
 1. If the package doesn't support x64 bit version, do not use `url64bit` and related parameters of `Install-ChocolateyPackage`.
 1. If you created custom helper functions put them all in the `helpers.ps1` to keep installer clean and understandable ([example](c:\work\_chocolatey\chocolatey-coreteampackages\automatic\GoogleChrome\tools)).
