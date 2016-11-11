@@ -66,7 +66,8 @@ Remember the following about the UI automation scripts:
 ## 1.5 Icons
 
 1. Follow the [package icon guidelines](https://github.com/chocolatey/chocolatey/wiki/CreatePackages#package-icon-guidelines).
-* Use http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}} as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where you added the icon. This makes necessary that adding packages to the repository consists of at least two commits (one for adding the icon and another for the iconUrl, using the previous commit hash as part of the iconUrl.
+* Use `http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}}` 
+as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where you added the icon. This makes necessary that adding packages to the repository consists of at least two commits - one for adding the icon, and another for the iconUrl using the previous commit hash as part of the iconUrl.
 1. Updating icons also requires to update the commit hash in the iconUrl, otherwise it will still point to the older version of the icon.
 
 # 2. Source Files
