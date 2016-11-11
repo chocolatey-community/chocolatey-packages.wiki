@@ -20,7 +20,7 @@ All contributors should issue pull request containing single package. In special
 1. Packages **must have an icon** if one is available. The icon must be named the same as the package and is placed in the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/icons) directory.
 1. Packages should **support multiple versions** if possible - do not use URLs that are not version specific as they will install wrong version when user provides `--version` parameter to `choco install`. If this is not possible, add a note that package doesn't support multiple versions.
 1. If the package doesn't support x64 bit version, do not use `url64bit` and related parameters of `Install-ChocolateyPackage`.
-1. If you created custom helper functions put them all in the `helpers.ps1` to keep installer clean and understandable ([example](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/GoogleChrome\tools)).
+1. If you created custom helper functions put them all in the `helpers.ps1` to keep installer clean and understandable ([example](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/GoogleChrome/tools)).
 1. Before pull request **make sure package can install and uninstall correctly** using the [chocolatey test environment](https://github.com/majkinetor/chocolatey-test-environment). It is used as a reference machine to prevent _it works on my computer syndrome_. AU function `Test-Package -Vagrant` can speed this up.
 
 ## 1.2 Metadata
