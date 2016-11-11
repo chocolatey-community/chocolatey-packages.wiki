@@ -61,7 +61,7 @@ If the package needs to perform tasks that cannot be done with command line swit
 
 Remember the following about the UI automation scripts:
 
-1. It must work on every locale available for Windows, so be careful when using strings of text of window in the script that could be different in another language.
+1. Script must work on every locale available for Windows, so be careful when using strings of text of window in the script that could be different in another language.
 1. Do not create brittle scripts that work only when user doesn't interfer. All script elements should be as precise as possible - for instance, instead of using [Send](https://autohotkey.com/docs/commands/Send.htm) function which will work correctly only if the desired window is active, use [ControlSend](https://autohotkey.com/docs/commands/ControlSend.htm) which doesn't require window activation or use [BlockInput](https://autohotkey.com/docs/commands/BlockInput.htm) for short period of time.
 
 ## 1.5 Icons
