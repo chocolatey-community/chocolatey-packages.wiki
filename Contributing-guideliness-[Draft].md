@@ -1,4 +1,4 @@
-This repository presents **the highest package standards**. Please read the following sections carefully.
+This repository presents **the latest and highest package standards**. Please read the following sections carefully.
 
 All contributors should issue pull request containing single package. In special cases multiple packages per PR can be allowed.
 
