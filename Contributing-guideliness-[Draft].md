@@ -18,6 +18,7 @@ All contributors should issue pull request containing single package. In special
   * Package nuspec file should be named **the same as the package directory**.
 1. Do not generally check in **binary files** of packaged software into this repository, because it will bloat this repository too much. So called _internalized_ packages include the packaged software directly in the nupkg instead of downloading it.
 1. Packages **must have an icon** if one is available. The icon must be named the same as the package and is placed in the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/icons) directory.
+  If the package name ends with either `.install` or `.portable` those suffixes may be ignored in the icon name.
 1. Packages should **support multiple versions** if possible - do not use URLs that are not version specific as they will install wrong version when user provides `--version` parameter to `choco install`. If this is not possible, add a note that package doesn't support multiple versions.
 1. If the package doesn't support x64 bit version, do not use `url64bit` and related parameters of `Install-ChocolateyPackage`.
 1. If you created custom helper functions put them all in the `helpers.ps1` to keep installer clean and understandable ([example](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/GoogleChrome/tools)).
@@ -52,6 +53,7 @@ All contributors should issue pull request containing single package. In special
 Create AU `./update.ps1` script for each automatic package.
 
 1. If you use `Invoke-WebRequest` to download a web page, try to use `UseBasicParsing` if possible. Otherwise, the script will require IE engine installed on Windows Server used to run the updater and may also break due to the _accept cookie_ popup (see [#382](https://github.com/chocolatey/chocolatey-coreteampackages/issues/382)).
+2. Unless the package installer/executable/archive needs some special handling (like the need to read version from file, or something else not available to be handled by AU), the file should never be manually downloaded.
 
 ## 1.4 UI Automation
 
@@ -71,10 +73,12 @@ Remember the following about the UI automation scripts:
 as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where you added the icon. This makes necessary that adding packages to the repository consists of at least two commits - one for adding the icon, and another for the iconUrl using the previous commit hash as part of the iconUrl.
 1. Updating icons also requires to update the commit hash in the iconUrl, otherwise it will still point to the older version of the icon.
 
+* __NOTE:__ You can read more about how to get the commit hash, or automate the adding of an icon Url on "[[How to add Icon Url]]"
+
 # 2. Source Files
 
-1. Always __use UTF-8__ for the `*.nuspec` and `*.ps1` files. See [character encodings](https://chocolatey.org/docs/create-packages#character-encoding).
-1. Indentation: 4 spaces. Replace tabs with spaces.
+1. Always __use UTF-8 without BOM__ for the `*.nuspec` and __UTF-8 with BOM__ for the `*.ps1` files. See [character encodings](https://chocolatey.org/docs/create-packages#character-encoding).
+1. Indentation: 2 spaces. Replace tabs with spaces.
 1. Keep the package source files clean and remove obsolete or outdated code and unnecessary comments.
 1. Comment non-obvious code so that others can easily understand what it does.
 1. Limit script files to 150 characters per line (except lines with URLs).
