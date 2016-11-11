@@ -2,6 +2,12 @@ This repository presents **the highest package standards**. Please read the foll
 
 All contributors should issue pull request containing single package. In special cases multiple packages per PR can be allowed.
 
+# TOC
+
+- [1. Packages](#1-packages)
+  - [1.1 Basics](#1-1-basics)
+- [2. Source]
+
 # 1. Packages
 
 ## 1.1 Basics
