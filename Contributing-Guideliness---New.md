@@ -1,11 +1,10 @@
-All packages in this repo should be in conformity with the [official package creation guidelines](https://github.com/chocolatey/chocolatey/wiki/CreatePackages).
-
 # 1. Packages
 
 All contributors should issue pull request containing single package. In special cases multiple packages per PR can be allowed.
 
 ## 1.1 Basics
 
+1. Conform with the [official package creation guidelines](https://github.com/chocolatey/chocolatey/wiki/CreatePackages).
 1. Decide if package is **manual or automatic**. Generally, packages without vendor updates for **minimum 3 years** should be considered manual. Automatic packages must use [AU](https://github.com/majkinetor/au) module.
 1. Naming
   * Package root directory should be named **the same as the package Id** with all lower letters.
