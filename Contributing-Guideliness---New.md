@@ -1,0 +1,64 @@
+All packages in this repo should be in conformity with the [official package creation guidelines](https://github.com/chocolatey/chocolatey/wiki/CreatePackages).
+
+# 1. Source Files
+
+1. See [this guide](https://github.com/chocolatey/choco/wiki/CreatePackagesQuickStart) on how to create packages.
+1. Always __use UTF-8__ for the `*.nuspec` and `*.ps1` files. See [character encodings](https://github.com/chocolatey/choco/wiki/CreatePackages#character-encoding).
+1. Indentation: 4 spaces.
+1. Keep the package source files clean and remove obsolete or outdated code and unnecessary comments.
+1. Comment non-obvious code so that others can easily understand what it does.
+1. Limit script files to 150 characters per line (except lines with URLs).
+1. Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your favorite editor.
+
+# 2. Packages
+
+All contributors should issue pull request containing single package. In special cases multiple packages per PR can be allowed.
+
+## 2.1 Basics
+
+1. Decide if package is **manual or automatic**. Generally, packages without vendor updates for **minimum 3 years** should be considered manual. Automatic packages must use [AU](https://github.com/majkinetor/au) module.
+1. Name the package nuspec file the same as the package directory.
+1. Do not generally check in **binary files** of packaged software into this repository, because it will bloat this repository too much. So called _internalized_ packages include the packaged software directly in the nupkg instead of downloading it.
+1. Packages **must have an icon** if one is available which must be named the same as the package which is placed in the `icons` directory.
+1. Packages should support **multiple versions** if possible. That is, do not use URLs that are not version specific as they will install wrong version when user provides `--version` parameter to `choco install`. If this is not possible, add a note that package doesn't support multiple versions.
+1. If the package doesn't support x64 bit version, do not use `url64bit` and related parameters of `Install-ChocolateyPackage`.
+
+## 2.2 Metadata
+
+1. Make sure the following metadata is present and correct (unless it doesn't apply): `projectSourceUrl`, `docsUrl`, `bugTrackerUrl`, `releaseNotes`.
+1. `packageSourceUrl` **must not point to the repository root** but to the package root directory.
+1. The following **tags** are mandatory to use if they apply:
+  1. `fos` - for all free and open source packages.
+  1. `cross-platform` - for all packages available on other platforms then Windows.
+  1. `freeware` - for all freeware but not open source packages.
+  1. `trial` - for all propriatery commercial tools that require license.
+  1. `cli` - for all command line tools.
+1. `description` should include:
+  1. `## Features` with basic software functionality.
+  1. `## Notes` with any special information to the user.
+  1. `## Parameters` with the list of all package parameters if they are present.
+
+## 2.3 AU script
+
+Create AU `./update.ps1` script for each automatic package.
+
+1. If you use `Invoke-WebRequest` to download a web page, try to use `UseBasicParsing` if possible. Otherwise, the script will require IE engine installed on Windows Server used to run the updater and may also break due to the _accept cookie_ popup (see [#382](https://github.com/chocolatey/chocolatey-coreteampackages/issues/382).
+
+## 2.4 UI automation
+
+Some installers do not provide silent arguments and can be difficult to automate.
+
+If the package needs to perform tasks that cannot be done with command line switches, e.g. clicking away a prompt during installation that cannot be suppressed like for example in the [dropbox](https://chocolatey.org/packages/dropbox) package, you can use [AutoHotkey](https://chocolatey.org/packages/autohotkey.portable). Make [autohotkey.portable](https://chocolatey.org/packages/autohotkey.portable) a dependency of the package. Prefer AutoHotkey over [AutoIt](https://chocolatey.org/packages/autoit.commandline), because AutoHotkey is more lightweight, FOS and more actively developed than AutoIt.
+
+Remember the following about the UI automation scripts:
+1. It must work on every locale available for Windows, so be careful when using strings of text of window in the script that could be different in another language.
+1. Do not create brittle scripts that work only when user doesn't interfer. All script elements should be as precise as possible - for instance, instead of using [Send](https://autohotkey.com/docs/commands/Send.htm) function which will work correctly only if the desired window is active, use [ControlSend](https://autohotkey.com/docs/commands/ControlSend.htm) which doesn't require window activation or use [BlockInput](https://autohotkey.com/docs/commands/BlockInput.htm) for short period of time.
+
+
+## Icons
+
+* Follow the [package icon guidelines](https://github.com/chocolatey/chocolatey/wiki/CreatePackages#package-icon-guidelines).
+* Use http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}} as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where you added the icon. This makes necessary that adding packages to the repository consists of at least two commits (one for adding the icon and another for the iconUrl, using the previous commit hash as part of the iconUrl).
+* Updating icons also requires to update the commit hash in the iconUrl, otherwise it will still point to the older version of the icon.
+
+
