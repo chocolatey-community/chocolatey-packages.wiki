@@ -76,4 +76,4 @@ Remember the following about the UI automation scripts:
 1. Keep the package source files clean and remove obsolete or outdated code and unnecessary comments.
 1. Comment non-obvious code so that others can easily understand what it does.
 1. Limit script files to 150 characters per line (except lines with URLs).
-1. Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your favorite editor.
+1. [Optional] Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your favorite editor.
