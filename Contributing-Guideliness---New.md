@@ -17,34 +17,44 @@ All contributors should issue pull request containing single package. In special
 ## 2.1 Basics
 
 1. Decide if package is **manual or automatic**. Generally, packages without vendor updates for **minimum 3 years** should be considered manual. Automatic packages must use [AU](https://github.com/majkinetor/au) module.
-1. Name the package nuspec file the same as the package directory.
+1. Naming
+  * Package root directory should be named **the same as the package Id** with all lower letters.
+  * Package nuspec file should be named **the same as the package directory**.
 1. Do not generally check in **binary files** of packaged software into this repository, because it will bloat this repository too much. So called _internalized_ packages include the packaged software directly in the nupkg instead of downloading it.
-1. Packages **must have an icon** if one is available which must be named the same as the package which is placed in the `icons` directory.
-1. Packages should support **multiple versions** if possible. That is, do not use URLs that are not version specific as they will install wrong version when user provides `--version` parameter to `choco install`. If this is not possible, add a note that package doesn't support multiple versions.
+1. Packages **must have an icon** if one is available which must be named the same as the package which is placed in the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/icons) directory.
+1. Packages should **support multiple versions** if possible - do not use URLs that are not version specific as they will install wrong version when user provides `--version` parameter to `choco install`. If this is not possible, add a note that package doesn't support multiple versions.
 1. If the package doesn't support x64 bit version, do not use `url64bit` and related parameters of `Install-ChocolateyPackage`.
+1. If you created custom helper functions put them all in the `helpers.ps1` to keep installer clean and understandable ([example](c:\work\_chocolatey\chocolatey-coreteampackages\automatic\GoogleChrome\tools)).
 
 ## 2.2 Metadata
 
 1. Make sure the following metadata is present and correct (unless it doesn't apply): `projectSourceUrl`, `docsUrl`, `bugTrackerUrl`, `releaseNotes`.
 1. `packageSourceUrl` **must not point to the repository root** but to the package root directory.
 1. The following **tags** are mandatory to use if they apply:
-  1. `fos` - for all free and open source packages.
-  1. `cross-platform` - for all packages available on other platforms then Windows.
-  1. `freeware` - for all freeware but not open source packages.
-  1. `trial` - for all propriatery commercial tools that require license.
-  1. `cli` - for all command line tools.
-1. `description` should include:
-  1. `## Features` with basic software functionality.
-  1. `## Notes` with any special information to the user.
-  1. `## Parameters` with the list of all package parameters if they are present.
 
-## 2.3 AU script
+  |tag|meaning|
+  |---|---|
+  | `fos` | for all free and open source packages|
+  | `cross-platform` | for all packages available on other platforms then Windows|
+  | `freeware` | for all freeware but not open source packages|
+  | `trial` | for all propriatery commercial tools that require license|
+  | `cli` | for all command line tools|
+
+1. `description` should include the following **2nd level headers (##)**:
+
+  |header|meaning|
+  |---|---|
+  | `Features` | with basic software functionality|
+  | `Notes` | with any special information to the user|
+  | `Parameters` | with the list of all package parameters if they are present|
+
+## 2.3 AU Script
 
 Create AU `./update.ps1` script for each automatic package.
 
-1. If you use `Invoke-WebRequest` to download a web page, try to use `UseBasicParsing` if possible. Otherwise, the script will require IE engine installed on Windows Server used to run the updater and may also break due to the _accept cookie_ popup (see [#382](https://github.com/chocolatey/chocolatey-coreteampackages/issues/382).
+1. If you use `Invoke-WebRequest` to download a web page, try to use `UseBasicParsing` if possible. Otherwise, the script will require IE engine installed on Windows Server used to run the updater and may also break due to the _accept cookie_ popup (see [#382](https://github.com/chocolatey/chocolatey-coreteampackages/issues/382)).
 
-## 2.4 UI automation
+## 2.4 UI Automation
 
 Some installers do not provide silent arguments and can be difficult to automate.
 
@@ -55,10 +65,10 @@ Remember the following about the UI automation scripts:
 1. Do not create brittle scripts that work only when user doesn't interfer. All script elements should be as precise as possible - for instance, instead of using [Send](https://autohotkey.com/docs/commands/Send.htm) function which will work correctly only if the desired window is active, use [ControlSend](https://autohotkey.com/docs/commands/ControlSend.htm) which doesn't require window activation or use [BlockInput](https://autohotkey.com/docs/commands/BlockInput.htm) for short period of time.
 
 
-## Icons
+## 2.5 Icons
 
-* Follow the [package icon guidelines](https://github.com/chocolatey/chocolatey/wiki/CreatePackages#package-icon-guidelines).
-* Use http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}} as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where you added the icon. This makes necessary that adding packages to the repository consists of at least two commits (one for adding the icon and another for the iconUrl, using the previous commit hash as part of the iconUrl).
-* Updating icons also requires to update the commit hash in the iconUrl, otherwise it will still point to the older version of the icon.
+1. Follow the [package icon guidelines](https://github.com/chocolatey/chocolatey/wiki/CreatePackages#package-icon-guidelines).
+* Use http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}} as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where you added the icon. This makes necessary that adding packages to the repository consists of at least two commits (one for adding the icon and another for the iconUrl, using the previous commit hash as part of the iconUrl.
+1. Updating icons also requires to update the commit hash in the iconUrl, otherwise it will still point to the older version of the icon.
 
 
