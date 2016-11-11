@@ -72,7 +72,7 @@ Remember the following about the UI automation scripts:
 # 2. Source Files
 
 1. Always __use UTF-8__ for the `*.nuspec` and `*.ps1` files. See [character encodings](https://chocolatey.org/docs/create-packages#character-encoding).
-1. Indentation: 4 spaces.
+1. Indentation: 4 spaces. Replace tabs with spaces.
 1. Keep the package source files clean and remove obsolete or outdated code and unnecessary comments.
 1. Comment non-obvious code so that others can easily understand what it does.
 1. Limit script files to 150 characters per line (except lines with URLs).
