@@ -57,6 +57,8 @@ Before pull request **make sure package can install and uninstall correctly** us
 If the package uses [Install-ChocolateyPackage](https://github.com/chocolatey/choco/wiki/HelpersInstallChocolateyPackage)
 `softwareName` should be set to represent software _Display Name_ correctly. You can use [myuninstaller](https://chocolatey.org/packages/myuninst) package to quickly determine it. 
 
+This information will be used in the future for better synchronization of chocolatey with Programs and Features installations that were done outside of the chocolatey [currentlly buisnis feature]. 
+
 ## 1.2 Metadata
 
 ### 1.2.1 Obligatory metadata
