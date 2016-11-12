@@ -77,7 +77,7 @@ Keep tags **lowercase**. Use `-` between words. The following tags are mandatory
 
 |tag|meaning|
 |---|---|
-| `fos` | for all free and open source packages|
+| `foss` | for all free and open source packages|
 | `cross-platform` | for all packages available on other platforms then Windows|
 | `freeware` | for all freeware but not open source packages|
 | `trial` | for all propriatery commercial tools that require license|
