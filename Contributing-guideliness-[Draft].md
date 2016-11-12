@@ -59,7 +59,7 @@ This information will be used in the future for better synchronization of chocol
 
 Before pull request **make sure package can install and uninstall correctly** using the [chocolatey test environment](https://github.com/majkinetor/chocolatey-test-environment). It is used as a reference machine to prevent _it works on my computer syndrome_. AU function `Test-Package -Vagrant` can speed this up.
 
-### 1.1.11 Pull Request one package
+### 1.1.11 Pull request one package
 
 Do not mix multiple packages in single pull request unless in specific special cases that fix common problem. 
 
@@ -102,6 +102,13 @@ If you use `Invoke-WebRequest` to download a web page, try to use `UseBasicParsi
 ### 1.3.2 Do not download large files
 
 Unless the package installer/executable/archive needs some special handling (like the need to read version from file, or something else not available to be handled by AU), anything bigger then 1MB should never be manually downloaded.
+
+### 1.3.3 Specify correct `NuspecVersion`
+
+Since commit message is used to push packages to the community repository (CR), prior to commit of the AU package specify correct `NuspecVersion` in the nuspec file as follows:
+
+1. If you want to fix the exisiting CR package version for which no update is available at vendor specify the `NuspecVersion` the same as `RemoteVersion`.
+1. If you want to push new package version to CR and `RemoteVersion` doesn't exist on CR, set `NuspecVersion` to `0.0`
 
 ## 1.4 UI Automation
 
