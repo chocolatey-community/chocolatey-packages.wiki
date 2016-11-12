@@ -13,24 +13,61 @@ All contributors should issue pull request containing single package. In special
 
 ## 1.1 Basics
 
-1. Conform with the [official package creation guidelines](https://chocolatey.org/docs/create-packages) and take a look at [quick start guide](https://chocolatey.org/docs/CreatePackagesQuickStart) on how to create packages.
-1. Decide if package is **manual or automatic**. Generally, packages without vendor updates for **minimum 3 years** should be considered manual. Automatic packages must use [AU](https://github.com/majkinetor/au) module.
-1. Naming
-  * Package root directory should be named **the same as the package Id** with all lower letters.
-  * Package nuspec file should be named **the same as the package directory**.
-1. Do not generally check in **binary files** of packaged software into this repository, because it will bloat this repository too much. So called _internalized_ packages include the packaged software directly in the nupkg instead of downloading it.
-1. Packages **must have an icon** if one is available. The icon must be named the same as the package and is placed in the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/icons) directory.
-  If the package name ends with either `.install` or `.portable` those suffixes may be ignored in the icon name.
-1. Packages should **support multiple versions** if possible - do not use URLs that are not version specific as they will install wrong version when user provides `--version` parameter to `choco install`. If this is not possible, add a note that package doesn't support multiple versions.
-1. If the package doesn't support x64 bit version, do not use `url64bit` and related parameters of `Install-ChocolateyPackage`.
-1. If you created custom helper functions put them all in the `helpers.ps1` to keep installer clean and understandable ([example](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/GoogleChrome/tools)).
-1. Before pull request **make sure package can install and uninstall correctly** using the [chocolatey test environment](https://github.com/majkinetor/chocolatey-test-environment). It is used as a reference machine to prevent _it works on my computer syndrome_. AU function `Test-Package -Vagrant` can speed this up.
+### 1.1.1 Conform to guidielines 
+
+Confirm with the [official package creation guidelines](https://chocolatey.org/docs/create-packages) and take a look at [quick start guide](https://chocolatey.org/docs/CreatePackagesQuickStart) on how to create packages.
+
+### 1.1.2 Manual or automatic
+
+Decide if package is **manual or automatic**. Generally, packages without vendor updates for **minimum 3 years** should be considered manual. Automatic packages must use [AU](https://github.com/majkinetor/au) module.
+
+### 1.1.3 Naming
+
+* Package root directory should be named **the same as the package Id** with all lower letters.
+* Package nuspec file should be named **the same as the package directory**.
+
+### 1.1.4 No Binary files
+
+Do not generally check in **binary files** of packaged software into this repository, because it will bloat this repository too much. So called _internalized_ packages include the packaged software directly in the nupkg instead of downloading it.
+
+### 1.1.5 Provide icon
+
+Packages **must have an icon** if one is available. The icon must be named the same as the package and is placed in the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/icons) directory.
+
+If the package name ends with either `.install` or `.portable` those suffixes may be ignored in the icon name.
+
+### 1.1.6 Support multiple versions
+
+Packages should **support multiple versions** if possible - do not use URLs that are not version specific as they will install wrong version when user provides `--version` parameter to `choco install`. If this is not possible, add a note that package doesn't support multiple versions.
+
+### 1.1.7 Support multiple architectures
+
+If the package doesn't support x64 bit version, do not use `url64bit` and related parameters of `Install-ChocolateyPackage`.
+
+### 1.1.8 Clean code
+
+If you created custom helper functions put them all in the `helpers.ps1` to keep installer clean and understandable ([example](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/GoogleChrome/tools)).
+
+### 1.1.9 PR one package 
+
+Before pull request **make sure package can install and uninstall correctly** using the [chocolatey test environment](https://github.com/majkinetor/chocolatey-test-environment). It is used as a reference machine to prevent _it works on my computer syndrome_. AU function `Test-Package -Vagrant` can speed this up.
+
+### 1.1.10 Set `softwareName`
+
+If the package uses [Install-ChocolateyPackage](https://github.com/chocolatey/choco/wiki/HelpersInstallChocolateyPackage)
+`softwareName` should be set to represent software _Display Name_ correctly. You can use [myuninstaller](https://chocolatey.org/packages/myuninst) package to quickly determine it. 
 
 ## 1.2 Metadata
 
-1. Make sure the following metadata is present and correct (unless it doesn't apply): `projectSourceUrl`, `docsUrl`, `bugTrackerUrl`, `releaseNotes`.
-1. `packageSourceUrl` **must not point to the repository root** but to the package root directory.
-1. The following **tags** are mandatory to use if they apply:
+### 1.2.1 Obligatory metadata
+
+ Make sure the following metadata is present and correct (unless it doesn't apply): `projectSourceUrl`, `docsUrl`, `bugTrackerUrl`, `releaseNotes`.
+
+`packageSourceUrl` **must not point to the repository root** but to the package root directory.
+
+### 1.2.2 Obligatory tags
+
+The following **tags** are mandatory to use if they apply:
 
   |tag|meaning|
   |---|---|
@@ -40,7 +77,9 @@ All contributors should issue pull request containing single package. In special
   | `trial` | for all propriatery commercial tools that require license|
   | `cli` | for all command line tools|
 
-1. `description` should include the following **2nd level headers (##)**:
+### 1.2.3 Informative description
+
+`description` should include the following **2nd level headers (##)**:
 
   |header|meaning|
   |---|---|
@@ -48,14 +87,16 @@ All contributors should issue pull request containing single package. In special
   | `Notes` | with any special information to the user|
   | `Parameters` | with the list of all package parameters if they are present|
 
-1. `softwareName` should be set to represent software _Display Name_ correctly. You can use [myuninstaller](https://chocolatey.org/packages/myuninst) package to quickly determine it. 
 
 ## 1.3 AU Script
 
-Create AU `./update.ps1` script for each automatic package.
+### 1.3.1 Use `UseBasicParsing` [Optional]
 
-1. If you use `Invoke-WebRequest` to download a web page, try to use `UseBasicParsing` if possible. Otherwise, the script will require IE engine installed on Windows Server used to run the updater and may also break due to the _accept cookie_ popup (see [#382](https://github.com/chocolatey/chocolatey-coreteampackages/issues/382)).
-2. Unless the package installer/executable/archive needs some special handling (like the need to read version from file, or something else not available to be handled by AU), the file should never be manually downloaded.
+If you use `Invoke-WebRequest` to download a web page, try to use `UseBasicParsing` if possible. Otherwise, the script will require IE engine installed on Windows Server used to run the updater and may also break due to the _accept cookie_ popup (see [#382](https://github.com/chocolatey/chocolatey-coreteampackages/issues/382)).
+
+### 1.3.2 Do not download large files
+
+Unless the package installer/executable/archive needs some special handling (like the need to read version from file, or something else not available to be handled by AU), anything bigger then 1MB should never be manually downloaded.
 
 ## 1.4 UI Automation
 
@@ -63,25 +104,44 @@ Some installers do not provide silent arguments and can be difficult to automate
 
 If the package needs to perform tasks that cannot be done with command line switches, e.g. clicking away a prompt during installation that cannot be suppressed like for example in the [dropbox](https://chocolatey.org/packages/dropbox) package, you can use [AutoHotkey](https://chocolatey.org/packages/autohotkey.portable). Make [autohotkey.portable](https://chocolatey.org/packages/autohotkey.portable) a dependency of the package. Prefer AutoHotkey over [AutoIt](https://chocolatey.org/packages/autoit.commandline), because AutoHotkey is more lightweight, FOS and more actively developed than AutoIt.
 
-Remember the following about the UI automation scripts:
+### 1.4.1 Locale independence
 
-1. Script must work on every locale available for Windows, so be careful when using strings of text of window in the script that could be different in another language.
-1. Do not create brittle scripts that work only when user doesn't interfer. All script elements should be as precise as possible - for instance, instead of using [Send](https://autohotkey.com/docs/commands/Send.htm) function which will work correctly only if the desired window is active, use [ControlSend](https://autohotkey.com/docs/commands/ControlSend.htm) which doesn't require window activation or use [BlockInput](https://autohotkey.com/docs/commands/BlockInput.htm) for short period of time.
+Script must work on every locale available for Windows, so be careful when using strings of text of window in the script that could be different in another language.
+
+### 1.4.2 Brittle scripts
+
+Do not create brittle scripts that work only when user doesn't interfer. All script elements should be as precise as possible - for instance, instead of using [Send](https://autohotkey.com/docs/commands/Send.htm) function which will work correctly only if the desired window is active, use [ControlSend](https://autohotkey.com/docs/commands/ControlSend.htm) which doesn't require window activation or use [BlockInput](https://autohotkey.com/docs/commands/BlockInput.htm) for short period of time.
 
 ## 1.5 Icons
 
-1. Follow the [package icon guidelines](https://chocolatey.org/docs/create-packages#package-icon-guidelines).
-* Use `http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}}` 
+### 1.5.1 Follow the guidelines
+
+Follow the [package icon guidelines](https://chocolatey.org/docs/create-packages#package-icon-guidelines).
+
+### 1.5.2 Use commit hash
+
+Use `http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}}` 
 as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where you added the icon. This makes necessary that adding packages to the repository consists of at least two commits - one for adding the icon, and another for the iconUrl using the previous commit hash as part of the iconUrl.
-1. Updating icons also requires to update the commit hash in the iconUrl, otherwise it will still point to the older version of the icon.
+
+Updating icons also requires to update the commit hash in the iconUrl, otherwise it will still point to the older version of the icon.
 
 * __NOTE:__ You can read more about how to get the commit hash, or automate the adding of an icon Url on "[[How to add Icon Url]]"
 
+
 # 2. Source Files
 
-1. Always __use UTF-8 without BOM__ for the `*.nuspec` and __UTF-8 with BOM__ for the `*.ps1` files. See [character encodings](https://chocolatey.org/docs/create-packages#character-encoding).
-1. Indentation: 2 spaces. Replace tabs with spaces.
-1. Keep the package source files clean and remove obsolete or outdated code and unnecessary comments.
-1. Comment non-obvious code so that others can easily understand what it does.
-1. Limit script files to 150 characters per line (except lines with URLs).
-1. [Optional] Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your favorite editor.
+### 2.1 Encoding 
+
+Always __use UTF-8 without BOM__ for the `*.nuspec` and __UTF-8 with BOM__ for the `*.ps1` files. See [character encodings](https://chocolatey.org/docs/create-packages#character-encoding).
+
+### 2.2 Identation 
+
+* Indentation: 2 spaces.
+* Replace tabs with spaces.
+* Limit script files to 150 characters per line (except lines with URLs).
+
+Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your favorite editor.
+
+### 2.3 Comments
+
+Keep the package source files clean and remove obsolete or outdated code and unnecessary comments. Comment non-obvious code so that others can easily understand what it does.
