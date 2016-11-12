@@ -109,6 +109,7 @@ Since commit message is used to push packages to the community repository (CR), 
 
 1. If you want to fix the exisiting CR package version for which no update is available at vendor specify the `NuspecVersion` the same as `RemoteVersion`.
 1. If you want to push new package version to CR and `RemoteVersion` doesn't exist on CR, set `NuspecVersion` to `0.0`
+1. If you want to fix package that is pushed but not yet approved (for example it fails verifier) set `NuspecVersion` to `0.0` or request in PR comment that you want version explicitelly set.
 
 ## 1.4 UI Automation
 
