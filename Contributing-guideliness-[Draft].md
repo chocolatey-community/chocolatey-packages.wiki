@@ -42,7 +42,8 @@ Packages should **support multiple versions** if possible - do not use URLs that
 
 ### 1.1.7 Support multiple architectures
 
-If the package doesn't support x64 bit version, do not use `url64bit` and related parameters of `Install-ChocolateyPackage`.
+* If the package doesn't support x64 bit version, do not use `url64bit` and related x64 parameters of `Install-ChocolateyPackage`.
+* if package is only x64, do not use `url` and related x32 parameters for future Windows Nano server compatibility.
 
 ### 1.1.8 Clean code
 
@@ -53,7 +54,7 @@ If you created custom helper functions put them all in the `helpers.ps1` to keep
 If the package uses [Install-ChocolateyPackage](https://github.com/chocolatey/choco/wiki/HelpersInstallChocolateyPackage)
 `softwareName` should be set to represent software _Display Name_ correctly. You can use [myuninstaller](https://chocolatey.org/packages/myuninst) package to quickly determine it. 
 
-This information will be used in the future for better synchronization of chocolatey with Programs and Features installations that were done outside of the chocolatey [currentlly buisnis feature]. 
+This information will be used in the future to detect if software is already installed and for better synchronization of chocolatey with Programs and Features installations that were done outside of the chocolatey. 
 
 ### 1.1.10 Test locally
 
