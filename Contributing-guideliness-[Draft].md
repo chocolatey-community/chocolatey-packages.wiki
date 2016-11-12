@@ -71,24 +71,23 @@ This information will be used in the future for better synchronization of chocol
 
 The following **tags** are mandatory to use if they apply:
 
-  |tag|meaning|
-  |---|---|
-  | `fos` | for all free and open source packages|
-  | `cross-platform` | for all packages available on other platforms then Windows|
-  | `freeware` | for all freeware but not open source packages|
-  | `trial` | for all propriatery commercial tools that require license|
-  | `cli` | for all command line tools|
+|tag|meaning|
+|---|---|
+| `fos` | for all free and open source packages|
+| `cross-platform` | for all packages available on other platforms then Windows|
+| `freeware` | for all freeware but not open source packages|
+| `trial` | for all propriatery commercial tools that require license|
+| `cli` | for all command line tools|
 
 ### 1.2.3 Informative description
 
 `description` should include the following **2nd level headers (##)**:
 
-  |header|meaning|
-  |---|---|
-  | `Features` | with basic software functionality|
-  | `Notes` | with any special information to the user|
-  | `Parameters` | with the list of all package parameters if they are present|
-
+|header|meaning|
+|---|---|
+| `Features` | with basic software functionality|
+| `Notes` | with any special information to the user|
+| `Parameters` | with the list of all package parameters if they are present|
 
 ## 1.3 AU Script
 
