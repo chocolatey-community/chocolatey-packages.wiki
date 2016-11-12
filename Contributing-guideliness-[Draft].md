@@ -48,9 +48,9 @@ If the package doesn't support x64 bit version, do not use `url64bit` and relate
 
 If you created custom helper functions put them all in the `helpers.ps1` to keep installer clean and understandable ([example](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/GoogleChrome/tools)).
 
-### 1.1.9 Pull Request one package 
+### 1.1.9 Pull Request one package
 
-Before pull request **make sure package can install and uninstall correctly** using the [chocolatey test environment](https://github.com/majkinetor/chocolatey-test-environment). It is used as a reference machine to prevent _it works on my computer syndrome_. AU function `Test-Package -Vagrant` can speed this up.
+Do not mix multiple packages in single pull request unless in specific special cases that fix common problem. 
 
 ### 1.1.10 Set `softwareName`
 
@@ -58,6 +58,10 @@ If the package uses [Install-ChocolateyPackage](https://github.com/chocolatey/ch
 `softwareName` should be set to represent software _Display Name_ correctly. You can use [myuninstaller](https://chocolatey.org/packages/myuninst) package to quickly determine it. 
 
 This information will be used in the future for better synchronization of chocolatey with Programs and Features installations that were done outside of the chocolatey [currentlly buisnis feature]. 
+
+### 1.1.11 Test locally
+
+Before pull request **make sure package can install and uninstall correctly** using the [chocolatey test environment](https://github.com/majkinetor/chocolatey-test-environment). It is used as a reference machine to prevent _it works on my computer syndrome_. AU function `Test-Package -Vagrant` can speed this up.
 
 ## 1.2 Metadata
 
