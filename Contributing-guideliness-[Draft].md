@@ -48,7 +48,7 @@ If the package doesn't support x64 bit version, do not use `url64bit` and relate
 
 If you created custom helper functions put them all in the `helpers.ps1` to keep installer clean and understandable ([example](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/GoogleChrome/tools)).
 
-### 1.1.9 PR one package 
+### 1.1.9 Pull Request one package 
 
 Before pull request **make sure package can install and uninstall correctly** using the [chocolatey test environment](https://github.com/majkinetor/chocolatey-test-environment). It is used as a reference machine to prevent _it works on my computer syndrome_. AU function `Test-Package -Vagrant` can speed this up.
 
