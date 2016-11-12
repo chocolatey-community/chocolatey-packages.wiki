@@ -121,7 +121,10 @@ Follow the [package icon guidelines](https://chocolatey.org/docs/create-packages
 
 ### 1.5.2 Use commit hash
 
-Use `http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}}` 
+Use 
+
+    http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}}
+
 as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where you added the icon. This makes necessary that adding packages to the repository consists of at least two commits - one for adding the icon, and another for the iconUrl using the previous commit hash as part of the iconUrl.
 
 Updating icons also requires to update the commit hash in the iconUrl, otherwise it will still point to the older version of the icon.
