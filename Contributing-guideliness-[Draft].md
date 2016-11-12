@@ -90,8 +90,8 @@ The following **tags** are mandatory to use if they apply:
 |header|meaning|
 |---|---|
 | `Features` | with basic software functionality|
-| `Notes` | with any special information to the user|
-| `Parameters` | with the list of all package parameters if they are present|
+| `Notes` | with any special information to the user if any|
+| `Parameters` | with the list of all package parameters if exist|
 
 ## 1.3 AU Script
 
