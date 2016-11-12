@@ -152,7 +152,7 @@ Always __use UTF-8 without BOM__ for the `*.nuspec` and __UTF-8 with BOM__ for t
 
 ### 2.2 Identation 
 
-* Indentation: 2 spaces.
+* Indentation: 4 spaces.
 * Replace tabs with spaces.
 * Limit script files to 150 characters per line (except lines with URLs).
 
