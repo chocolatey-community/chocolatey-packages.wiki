@@ -73,7 +73,7 @@ Do not mix multiple packages in single pull request unless in specific special c
 
 ### 1.2.2 Obligatory tags
 
-The following **tags** are mandatory to use if they apply:
+Keep tags **lowercase**. Use `-` between words. The following tags are mandatory to use if they apply:
 
 |tag|meaning|
 |---|---|
