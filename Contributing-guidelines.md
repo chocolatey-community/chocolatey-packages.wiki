@@ -85,6 +85,8 @@ Keep tags **lowercase**. Use `-` between words. The following tags are mandatory
 | `trial` | for all propriatery commercial tools that require license|
 | `cli` | for all command line tools|
 
+**Note**: If the software provides both free and paid variant within the same executable so that free version doesn't have a time limit, mark them as both `freeware` and `trial`.
+
 ### 1.2.3 Informative description
 
 `description` should include the following **2nd level headers (##)**:
