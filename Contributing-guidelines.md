@@ -69,7 +69,7 @@ Do not mix multiple packages in single pull request unless in specific special c
 
 ### 1.2.1 Obligatory metadata
 
- Make sure the following metadata is present and correct (unless it doesn't apply): `projectSourceUrl`, `docsUrl`, `bugTrackerUrl`, `releaseNotes`.
+ Make sure the following metadata is present and correct (unless it doesn't apply): `packageSourceUrl`, `projectSourceUrl`, `docsUrl`, `bugTrackerUrl`, `releaseNotes`, `licenseUrl`, `iconUrl` `releaseNotes`.
 
 `packageSourceUrl` **must not point to the repository root** but to the package root directory.
 
