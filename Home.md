@@ -5,4 +5,4 @@ If you want to contribute to this repository, **first make sure you understand t
 * See [this guide](https://github.com/chocolatey/choco/wiki/CreatePackagesQuickStart) on how to create packages.
 * See [this guide](https://github.com/chocolatey/choco/wiki/AutomaticPackages) on how to create automatic packages.
 
-On top of that, **this repository has its own guidelines**. See [contributing guidelines](https://github.com/chocolatey/chocolatey-coreteampackages/wiki/Contributing-guidelines) for information on how to commit to this repository.
+On top of that, **this repository has its own guidelines** - see [contributing guidelines](https://github.com/chocolatey/chocolatey-coreteampackages/wiki/Contributing-guidelines) for information on how to commit to this repository.
