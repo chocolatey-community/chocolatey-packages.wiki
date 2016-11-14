@@ -1,7 +1,1 @@
-* [Packages](#1-packages)
-  * [Basics](#11-basics)
-  * [Metadata](#12-metadata)
-  * [AU Script](#13-au-script)
-  * [UI Automation](#14-ui-automation)
-  * [Icons](#15-icons)
-* [Source Files](#2-source-files)
+v
