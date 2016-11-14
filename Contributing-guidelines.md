@@ -13,7 +13,7 @@ All contributors should issue pull request containing single package. In special
 
 ## 1.1 Basics
 
-### 1.1.1 Conform to guidielines 
+### 1.1.1 Conform to guidelines 
 
 Conform with the [official package creation guidelines](https://chocolatey.org/docs/create-packages) and take a look at [quick start guide](https://chocolatey.org/docs/CreatePackagesQuickStart) on how to create packages.
 
