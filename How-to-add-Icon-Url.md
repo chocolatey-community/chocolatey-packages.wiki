@@ -5,10 +5,12 @@ You got two suggested options to add an icon to the the iconUrl element in the p
 ## Manually
 
 1. Download and save the icon in the icons folder.
-2. Add and Commit the icon.
-3. Run the following to get the commit hash: `git log -1 --format="%H" [optional path to icon if not last commit]`
-4. Follow the described steps to obtain the rawgit url described here: [How to add icon to rawgit](#how-to-add-icon-to-rawgit).
-5. Type (or paste) the resulting cdn.rawgit url obtained from the previous step to the `<iconUrl>URL_GOES_HERE</iconUrl>` location in the package nuspec file.
+1. Add and Commit the icon.
+1. Run the following to get the commit hash: `git log -1 --format="%H" [optional path to icon if not last commit]`
+1. Push an icon file to the repository and navigate to its raw link on GitHub of the commit where the icon was added, e.g. https://raw.githubusercontent.com/chocolatey/chocolatey-coreteampackages/edba4a5849ff756e767cba86641bea97ff5721fe/icons/picard.png
+1. Replace “https://raw.githubusercontent” of the URL with “http://cdn.rawgit”, so the URL from the example above would become to http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/edba4a5849ff756e767cba86641bea97ff5721fe/icons/picard.png
+1. Use the URL from 2. as package iconUrl. Rawgit will automatically fetch the icon from GitHub on the first HTTP request and cache it permanently. Therefore the specific commit hash is needed to be able to update the icon, using the same URL and only replace the commit SHA1 with the new one.
+1. Type (or paste) the resulting cdn.rawgit url obtained from the previous step to the `<iconUrl>URL_GOES_HERE</iconUrl>` location in the package nuspec file.
 
 ## Using PowerShell
 
@@ -17,8 +19,3 @@ You got two suggested options to add an icon to the the iconUrl element in the p
 3. All done
 
 
-# How to add icon to rawgit
-
-1. Push an icon file to the repository and navigate to its raw link on GitHub of the commit where the icon was added, e.g. https://raw.githubusercontent.com/chocolatey/chocolatey-coreteampackages/edba4a5849ff756e767cba86641bea97ff5721fe/icons/picard.png
-2. Replace “https://raw.githubusercontent” of the URL with “http://cdn.rawgit”, so the URL from the example above would become to http://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/edba4a5849ff756e767cba86641bea97ff5721fe/icons/picard.png
-3. Use the URL from 2. as package iconUrl. Rawgit will automatically fetch the icon from GitHub on the first HTTP request and cache it permanently. Therefore the specific commit hash is needed to be able to update the icon, using the same URL and only replace the commit SHA1 with the new one.
