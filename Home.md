@@ -1,6 +1,6 @@
 # Welcome to the Core Team Packages repository!
 
-If you want to contribute to this repository, first make sure you understand basics:
+If you want to contribute to this repository, **first make sure you understand the basics**:
 
 * See [this guide](https://github.com/chocolatey/choco/wiki/CreatePackagesQuickStart) on how to create packages.
 * See [this guide](https://github.com/chocolatey/choco/wiki/AutomaticPackages) on how to create automatic packages.
