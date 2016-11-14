@@ -84,6 +84,7 @@ Keep tags **lowercase**. Use `-` between words. The following tags are mandatory
 | `freeware` | for all freeware but not open source packages|
 | `trial` | for all propriatery commercial tools that require license|
 | `cli` | for all command line tools|
+| `discontinued` | for all discontinued tools |
 
 **Note**: If the software provides both free and paid variant within the same executable so that free version doesn't have a time limit, mark them as both `freeware` and `trial`.
 
