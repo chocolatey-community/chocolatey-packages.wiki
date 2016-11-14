@@ -105,7 +105,7 @@ Keep tags **lowercase**. Use `-` between words. The following tags are mandatory
 | `Notes` | with any special information to the user if any|
 | `Parameters` | with the list of all package parameters if exist|
 
-The content of those headers must be bullet list.
+The content of those headers should be bullet list.
 
 ## 1.3 AU Script
 
