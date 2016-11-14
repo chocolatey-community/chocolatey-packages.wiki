@@ -69,7 +69,7 @@ Do not mix multiple packages in single pull request unless in specific special c
 
 1. When taking a dependency **on an extension, specify the minimum version**.
 Without this, any version satisfies the dependency. That means unless someone upgrades the extension outside of their process or incidentally install some package that uses newer version explicitly set, it will not automatically upgrade to the latest version.
-1. When creating a dependency **for virtual package, use exact version** for both virtual package & the dependent package (.install or .portable).
+1. When creating a dependency **for virtual package, use exact version** of the dependent package (.install or .portable) which should be the same as that of virtual package. 
 1. When taking a dependency on **anything else, specify minimum or exact version**.
 
 ## 1.2 Metadata
