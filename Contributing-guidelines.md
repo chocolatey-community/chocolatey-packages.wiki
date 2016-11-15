@@ -72,6 +72,10 @@ Without this, any version satisfies the dependency. That means unless someone up
 1. When creating a dependency **for virtual package, use exact version** of the dependent package (.install or .portable) which should be the same as that of virtual package. 
 1. When taking a dependency on **anything else, specify minimum or exact version**.
 
+### 1.1.13 Provide uninstaller only if needed
+
+Packages should have uninstaller if auto uninstall doesn't work.
+
 ## 1.2 Metadata
 
 ### 1.2.1 Obligatory metadata
