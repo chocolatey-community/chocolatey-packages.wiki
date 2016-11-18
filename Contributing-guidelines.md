@@ -61,18 +61,14 @@ This information will be used in the future to detect if software is already ins
 
 Before pull request **make sure package can install and uninstall correctly** using the [chocolatey test environment](https://github.com/majkinetor/chocolatey-test-environment). It is used as a reference machine to prevent _it works on my computer syndrome_. AU function `Test-Package -Vagrant` can speed this up.
 
-### 1.1.11 Pull request one package
-
-Do not mix multiple packages in single pull request unless in specific special cases that fix common problem. 
-
-### 1.1.12 Dependency versions
+### 1.1.11 Dependency versions
 
 1. When taking a dependency **on an extension, specify the minimum version**.
 Without this, any version satisfies the dependency. That means unless someone upgrades the extension outside of their process or incidentally install some package that uses newer version explicitly set, it will not automatically upgrade to the latest version.
 1. When creating a dependency **for virtual package, use exact version** of the dependent package (.install or .portable) which should be the same as that of virtual package. 
 1. When taking a dependency on **anything else, specify minimum or exact version**.
 
-### 1.1.13 Provide uninstaller only if needed
+### 1.1.12 Provide uninstaller only if needed
 
 Packages should have uninstaller if auto uninstall doesn't work.
 
@@ -179,3 +175,8 @@ Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your
 ### 2.3 Comments
 
 Keep the package source files clean and remove obsolete or outdated code and unnecessary comments. Comment non-obvious code so that others can easily understand what it does.
+
+### 2.4 Pull request one package
+
+Do not mix multiple packages in single pull request unless in specific special cases that fix common problem. 
+
