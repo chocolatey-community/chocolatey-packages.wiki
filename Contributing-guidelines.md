@@ -96,13 +96,13 @@ Keep tags **lowercase**. Use `-` between words. The following tags are mandatory
 
 ### 1.2.3 Informative description
 
-`description` should include the following **2nd level headers (##)**:
+`description` should include the following **2nd level headers (##)** in the given order:
 
 |header|meaning|
 |---|---|
 | `Features` | with basic software functionality|
+| `Package Parameters` | with the list of all package parameters if exist|
 | `Notes` | with any special information to the user if any|
-| `Parameters` | with the list of all package parameters if exist|
 
 The content of those headers should be bullet list.
 
