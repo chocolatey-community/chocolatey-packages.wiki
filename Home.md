@@ -1,4 +1,4 @@
-# Welcome to the Core Team Packages repository!
+## Welcome to the Core Team Packages repository!
 
 If you want to contribute to this repository, **first make sure you understand the basics**:
 
