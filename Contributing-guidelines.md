@@ -190,3 +190,16 @@ Issues that remain open for 6 months without any feedback may be closed with lab
 ### 3.3 Pull request one package
 
 Do not mix multiple packages in single pull request unless in specific special cases that fix common problem. 
+
+### 3.4 Use labels
+
+Most of the labels are self describing, here are few that require explanation:
+
+- [push required](https://github.com/chocolatey/chocolatey-coreteampackages/pulls?q=is%3Apr+is%3Aclosed+label%3A%224+-+Push+required%22)  
+Package is done when its pushed to community repository - If you fix the package source code and commit PR, the job is generally not over if its not pushed. Using AU package can be pushed with commit commands but sometimes its overseen.
+- [wontfix](https://github.com/chocolatey/chocolatey-coreteampackages/labels/wontfix)  
+Team doesn't think there is anything to fix here.
+- [Unresolved](https://github.com/chocolatey/chocolatey-coreteampackages/labels/Unresolved)  
+The issue is unresolved - no feedback, no interest and it probably expired.
+- [Triaging](https://github.com/chocolatey/chocolatey-coreteampackages/labels/Triaging)  
+Team is checking, confirming and measure out the request.
