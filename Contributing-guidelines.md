@@ -195,9 +195,9 @@ Do not mix multiple packages in single pull request unless in specific special c
 
 Most of the labels are self describing, here are few that require explanation:
 
-- [push required](https://github.com/chocolatey/chocolatey-coreteampackages/pulls?q=is%3Apr+is%3Aclosed+label%3A%224+-+Push+required%22)  
+- [Push required](https://github.com/chocolatey/chocolatey-coreteampackages/pulls?q=is%3Apr+is%3Aclosed+label%3A%224+-+Push+required%22)  
 Package is done when its pushed to community repository - If you fix the package source code and commit PR, the job is generally not over if its not pushed. Using AU package can be pushed with commit commands but sometimes its overseen.
-- [wontfix](https://github.com/chocolatey/chocolatey-coreteampackages/labels/wontfix)  
+- [Wontfix](https://github.com/chocolatey/chocolatey-coreteampackages/labels/wontfix)  
 Team doesn't think there is anything to fix here.
 - [Unresolved](https://github.com/chocolatey/chocolatey-coreteampackages/labels/Unresolved)  
 The issue is unresolved - no feedback, no interest and it probably expired.
