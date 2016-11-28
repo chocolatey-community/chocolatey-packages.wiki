@@ -6,7 +6,7 @@ When migrating a package from an existing Chocolatey Package Repository, there a
   * If the package is using ketarin:
     * Remove the ketarin.*.xml file.
     * If the _output folder is checked into the repository, delete the folder associated with the package.
-  * Leave the icon used by the package in place, this will mean that old package versions will still have a valid URL
+  * Leave the icon used by the package in place, this will mean that old package versions will still have a valid URL.
 1. Create a PR to this repository for the package.  This will include:
   * Following all guidelines listed [here](https://github.com/chocolatey/chocolatey-coreteampackages/wiki/Contributing-guidelines).
 1. Discuss with the existing maintainer if they want to remain a package maintainer.  If not, remove the maintainer from the nuspec file, and from chocolatey.org for that package.
