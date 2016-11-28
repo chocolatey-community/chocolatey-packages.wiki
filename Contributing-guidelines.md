@@ -195,11 +195,11 @@ Do not mix multiple packages in single pull request unless in specific special c
 
 Most of the labels are self describing, here are few that require explanation:
 
-- [Push required](https://github.com/chocolatey/chocolatey-coreteampackages/pulls?q=is%3Apr+is%3Aclosed+label%3A%224+-+Push+required%22)  
+- [Push required]https://github.com/chocolatey/chocolatey-coreteampackages/pulls?utf8=%E2%9C%93&q=label%3A%224%20-%20Push%20required%22%20)  
 Package is done when its pushed to community repository - If you fix the package source code and commit PR, the job is generally not over if its not pushed. Using AU package can be pushed with commit commands but sometimes its overseen.
-- [Wontfix](https://github.com/chocolatey/chocolatey-coreteampackages/labels/wontfix)  
+- [Wontfix](https://github.com/chocolatey/chocolatey-coreteampackages/issues?utf8=%E2%9C%93&q=label%3Awontfix%20)  
 Team doesn't think there is anything to fix here.
-- [Unresolved](https://github.com/chocolatey/chocolatey-coreteampackages/labels/Unresolved)  
+- [Unresolved](https://github.com/chocolatey/chocolatey-coreteampackages/issues?utf8=%E2%9C%93&q=label%3AUnresolved%20)  
 The issue is unresolved - no feedback, no interest and it probably expired.
-- [Triaging](https://github.com/chocolatey/chocolatey-coreteampackages/labels/Triaging)  
+- [Triaging](https://github.com/chocolatey/chocolatey-coreteampackages/issues?utf8=%E2%9C%93&q=label%3ATriaging%20)  
 Team is checking, confirming and measure out the request.
