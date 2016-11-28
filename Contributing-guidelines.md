@@ -103,11 +103,9 @@ Keep tags **lowercase**. Use `-` between words. The following tags are mandatory
 
 |header|meaning|
 |---|---|
-| `Features` | with basic software functionality|
-| `Package Parameters` | with the list of all package parameters if exist|
-| `Notes` | with any special information to the user if any|
-
-The content of those headers should be bullet list.
+| `Features` | Text with basic software functionality|
+| `Package parameters` | Markdown table with the list of all package parameters|
+| `Notes` | Bullet list with any special information to the user if any|
 
 ## 1.3 AU Script
 
