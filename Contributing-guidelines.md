@@ -19,8 +19,6 @@ Conform with the [official package creation guidelines](https://chocolatey.org/d
 
 You shoould also know how to [deprecate a package](https://chocolatey.org/docs/how-to-deprecate-a-chocolatey-package).
 
-Good communiction is essential so please take a look at [etiquette](https://github.com/chocolatey/choco/blob/master/README.md#etiquette-regarding-communication) regarding it.
-
 ### 1.1.2 Manual or automatic
 
 Decide if package is **manual or automatic**. Generally, packages without vendor updates for **minimum 3 years** should be considered manual. Automatic packages must use [AU](https://github.com/majkinetor/au) module.
@@ -176,7 +174,18 @@ Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your
 
 Keep the package source files clean and remove obsolete or outdated code and unnecessary comments. Comment non-obvious code so that others can easily understand what it does.
 
-### 2.4 Pull request one package
+# 3. Teamwork
+
+Good communiction is essential so please take a look at [etiquette](https://github.com/chocolatey/choco/blob/master/README.md#etiquette-regarding-communication) regarding it.
+
+### 3.1 Push request expires after 6 months
+
+PRs that remain open for 6 months without any feedback may be closed with label [Unresolved](https://github.com/chocolatey/chocolatey-coreteampackages/labels/Unresolved)
+
+### 3.2 Open issue expires after 6 months
+
+Issues that remain open for 6 months without any feedback may be closed with label [Unresolved](https://github.com/chocolatey/chocolatey-coreteampackages/labels/Unresolved)
+
+### 3.3 Pull request one package
 
 Do not mix multiple packages in single pull request unless in specific special cases that fix common problem. 
-
