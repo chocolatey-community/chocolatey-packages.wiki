@@ -202,4 +202,4 @@ Team doesn't think there is anything to fix here.
 - [Unresolved](https://github.com/chocolatey/chocolatey-coreteampackages/issues?utf8=%E2%9C%93&q=label%3AUnresolved%20)  
 The issue is unresolved - no feedback, no interest and it probably expired.
 - [Triaging](https://github.com/chocolatey/chocolatey-coreteampackages/issues?utf8=%E2%9C%93&q=label%3ATriaging%20)  
-Team is checking, confirming and measure out the request.
+Team is checking, confirming and measuring out the request.
