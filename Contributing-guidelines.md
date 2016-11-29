@@ -181,11 +181,11 @@ Good communiction is essential so please take a look at [etiquette](https://gith
 
 ### 3.1 Push request expires after 6 months
 
-PRs that remain open for 6 months without any feedback may be closed with label [Unresolved](https://github.com/chocolatey/chocolatey-coreteampackages/labels/Unresolved).
+PRs that remain open for 6 months without any feedback may be closed with label [Unresolved](https://github.com/chocolatey/chocolatey-coreteampackages/issues?utf8=%E2%9C%93&q=label%3AUnresolved%20).
 
 ### 3.2 Open issue expires after 6 months
 
-Issues that remain open for 6 months without any feedback may be closed with label [Unresolved](https://github.com/chocolatey/chocolatey-coreteampackages/labels/Unresolved).
+Issues that remain open for 6 months without any feedback may be closed with label [Unresolved](https://github.com/chocolatey/chocolatey-coreteampackages/issues?utf8=%E2%9C%93&q=label%3AUnresolved%20).
 
 ### 3.3 Pull request one package
 
