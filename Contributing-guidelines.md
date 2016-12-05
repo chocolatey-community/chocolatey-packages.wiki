@@ -32,7 +32,7 @@ Both *package root directory* and  *nuspec file* should be named **the same as t
 
 Do not generally check in **binary files** of packaged software into this repository, because it will bloat this repository too much. 
 
-So called _embedded_ packages include the packaged software directly in the nupkg instead of downloading it. Only tools that allow redistribution in their license can be embedded and such packages must include two aditional files - `VERIFICATION.txt` and file with information about license.
+So called _embedded_ packages include the packaged software directly in the nupkg instead of downloading it. Only tools that allow redistribution in their license can be embedded and such packages must include two additional files - `VERIFICATION.txt` and file with information about license.
 
 The repository is ignoring binary files via `.gitignore` - AU is used to produce correct package that includes binaries during automatic update procedure. See the following packages as an example: [qbittorent](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/qbittorrent), [less](https://github.com/majkinetor/au-packages/tree/master/less), [smplayer](https://github.com/majkinetor/au-packages/tree/master/smplayer).
 
