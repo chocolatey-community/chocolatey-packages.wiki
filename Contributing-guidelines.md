@@ -34,7 +34,7 @@ Binary files can not be generally checked in into this repository because it wil
 
 So called _embedded_ packages include the packaged software directly in the nupkg instead of downloading it. Only tools that allow redistribution in their license can be embedded and such packages must include two additional files - `VERIFICATION.txt` and file with information about license.
 
-The repository is ignoring binary files via `.gitignore` - AU is used to produce correct package that includes binaries during automatic update procedure. See the following packages as an example: [qbittorent](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/qbittorrent), [less](https://github.com/majkinetor/au-packages/tree/master/less), [smplayer](https://github.com/majkinetor/au-packages/tree/master/smplayer).
+The repository is ignoring binary files via `.gitignore`. Automatic packages use AU functions to produce correct package that includes binaries during automatic update procedure. See the following packages as an example: [qbittorent](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/qbittorrent), [less](https://github.com/majkinetor/au-packages/tree/master/less), [smplayer](https://github.com/majkinetor/au-packages/tree/master/smplayer).
 
 For software that explicitelly doesn't allow redistribution via adequate license the one may **contact the vendor**, ask for the redistribution rights and provide proof in the package in the form of:
 
