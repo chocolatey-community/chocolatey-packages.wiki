@@ -36,6 +36,8 @@ So called _embeded_ packages include the packaged software directly in the nupkg
 
 The repository is ignoring binary files via `.gitignore` but AU is used to produce correct package that includes binaries. See the following packages as an example: [qbittorent](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/qbittorrent), [less](https://github.com/majkinetor/au-packages/tree/master/less), [smplayer](https://github.com/majkinetor/au-packages/tree/master/smplayer).
 
+**NOTE**: 150MB is the maximum size of the package. Larger packages must be downloaded.
+
 ### 1.1.5 Provide icon
 
 Packages **must have an icon** if one is available. The icon must be named the same as the package and is placed in the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/icons) directory.
