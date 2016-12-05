@@ -36,10 +36,19 @@ So called _embedded_ packages include the packaged software directly in the nupk
 
 The repository is ignoring binary files via `.gitignore` - AU is used to produce correct package that includes binaries during automatic update procedure. See the following packages as an example: [qbittorent](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/qbittorrent), [less](https://github.com/majkinetor/au-packages/tree/master/less), [smplayer](https://github.com/majkinetor/au-packages/tree/master/smplayer).
 
+For software that explicitelly doesn't allow redistribution via adequate license the one may **contact the vendor**, ask for the redistribution rights and provide proof in the package. Provide proof in the form of:
+
+- PDF of a signed license
+- signed letter
+- PDF of an email chain granting that permission
+
+As an example take a look at the [balsamiqmockups3](https://chocolatey.org/packages/balsamiqmockups3) package.  
+Embeding non allowed binaries may have [legal reprecussions](https://chocolatey.org/docs/legal). 
+
 **NOTES**: 
 - 150MB is the maximum size of the package. Larger tools must be downloaded from a vendor site or mirror.
 - Its generally **recommended to create embedded packages** because they don't depend on vendor site working and substantially reduce the network related problems - 404 (file not found) problem and potential vendor bandwidth leaching issues are completely solved by embedding. 
-- For software that explicitelly doesn't allow redistribution via adequate license the one may contact the vendor, ask for the redistribution rights and provide response in the package. Embeding non allowed binaries may have [legal reprecussions](https://chocolatey.org/docs/legal). 
+
 
 ### 1.1.5 Provide icon
 
