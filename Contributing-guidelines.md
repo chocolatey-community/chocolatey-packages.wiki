@@ -38,7 +38,7 @@ The repository is ignoring binary files via `.gitignore` - AU is used to produce
 
 **NOTES**: 
 - 150MB is the maximum size of the package. Larger tools must be downloaded from a vendor site or mirror.
-- Its generally **recommended to create embedded packages** because they don't depend on vendor site working and substantially reduce the network related problems - 404 (file not found) problem and potential vendor badnwith leaching issues are completelly solved by embeding. 
+- Its generally **recommended to create embedded packages** because they don't depend on vendor site working and substantially reduce the network related problems - 404 (file not found) problem and potential vendor badnwith leaching issues are completely solved by embeding. 
 
 ### 1.1.5 Provide icon
 
