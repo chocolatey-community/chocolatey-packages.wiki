@@ -36,7 +36,7 @@ So called _embedded_ packages include the packaged software directly in the nupk
 
 The repository is ignoring binary files via `.gitignore` - AU is used to produce correct package that includes binaries during automatic update procedure. See the following packages as an example: [qbittorent](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/qbittorrent), [less](https://github.com/majkinetor/au-packages/tree/master/less), [smplayer](https://github.com/majkinetor/au-packages/tree/master/smplayer).
 
-For software that explicitelly doesn't allow redistribution via adequate license the one may **contact the vendor**, ask for the redistribution rights and provide proof in the package. Provide proof in the form of:
+For software that explicitelly doesn't allow redistribution via adequate license the one may **contact the vendor**, ask for the redistribution rights and provide proof in the package in the form of:
 
 - PDF of a signed license
 - signed letter
