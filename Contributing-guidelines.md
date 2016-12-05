@@ -30,7 +30,7 @@ Both *package root directory* and  *nuspec file* should be named **the same as t
 
 ### 1.1.4 No Binary files in repository
 
-Do not generally check in **binary files** of packaged software into this repository, because it will bloat this repository too much. 
+Binary files can not be generally check in into this repository, because it will bloat it too much. 
 
 So called _embedded_ packages include the packaged software directly in the nupkg instead of downloading it. Only tools that allow redistribution in their license can be embedded and such packages must include two additional files - `VERIFICATION.txt` and file with information about license.
 
