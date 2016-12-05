@@ -28,9 +28,13 @@ Decide if package is **manual or automatic**. Generally, packages without vendor
 
 Both *package root directory* and  *nuspec file* should be named **the same as the package Id** with all lower letters. 
 
-### 1.1.4 No Binary files
+### 1.1.4 No Binary files in repository
 
-Do not generally check in **binary files** of packaged software into this repository, because it will bloat this repository too much. So called _internalized_ packages include the packaged software directly in the nupkg instead of downloading it.
+Do not generally check in **binary files** of packaged software into this repository, because it will bloat this repository too much. 
+
+So called _embeded_ packages include the packaged software directly in the nupkg instead of downloading it. Only tools that allow redistribution in their license can be embeded and such packages must include two aditional files - `VERIFICATION.txt` and file with information about license.
+
+The repository is ignoring binary files via `.gitignore` but AU is used to produce correct package that includes binaries. See the following packages as an example: [qbittorent](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/qbittorrent) [less](https://github.com/majkinetor/au-packages/tree/master/less) [smplayer](https://github.com/majkinetor/au-packages/tree/master/smplayer).
 
 ### 1.1.5 Provide icon
 
