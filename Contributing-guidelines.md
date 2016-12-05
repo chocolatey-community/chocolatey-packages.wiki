@@ -39,6 +39,7 @@ The repository is ignoring binary files via `.gitignore` - AU is used to produce
 **NOTES**: 
 - 150MB is the maximum size of the package. Larger tools must be downloaded from a vendor site or mirror.
 - Its generally **recommended to create embedded packages** because they don't depend on vendor site working and substantially reduce the network related problems - 404 (file not found) problem and potential vendor bandwidth leaching issues are completely solved by embedding. 
+- For software that explicitelly doesn't allow redistribution via adequate license the one may contact the vendor, ask for the redistribution rights and provide response in the package. Embeding non allowed binaries may have [legal reprecussions](https://chocolatey.org/docs/legal). 
 
 ### 1.1.5 Provide icon
 
