@@ -211,7 +211,7 @@ Issues that remain open for 6 months without any feedback may be closed with lab
 
 Do not mix multiple packages in single pull request unless in specific special cases that fix common problem. 
 
-### 3.4 Use labels
+### 3.4 Understanding labels
 
 Most of the labels are self describing, here are few that require explanation:
 
