@@ -11,7 +11,7 @@ Packages shold be generally usable by anybody without any special prerequisites.
 
 ## Priorities
 
-To achieve those goals we are using the following the following priorities when adding new or maintaing existing packages:
+To achieve those goals we are using the following priorities when adding new or maintaing existing packages:
 
 1. Cross platform FOSS packages.
 1. Windows only FOSS packages.
