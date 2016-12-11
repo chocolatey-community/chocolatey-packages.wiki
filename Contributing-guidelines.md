@@ -44,9 +44,7 @@ For software that explicitelly doesn't allow redistribution via adequate license
 
 As an example take a look at the [balsamiqmockups3](https://chocolatey.org/packages/balsamiqmockups3) package. Embeding non allowed binaries may have [legal repercussions](https://chocolatey.org/docs/legal). 
 
-**NOTES**: 
-- 150MB is the maximum size of the package. Larger tools must be downloaded from a vendor site or mirror.
-
+**NOTE**: 150MB is the maximum size of the package. Larger tools must be downloaded from a vendor site or mirror.
 
 ### 1.1.5 Provide icon
 
