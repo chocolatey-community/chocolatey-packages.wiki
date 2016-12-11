@@ -126,8 +126,8 @@ Keep tags **lowercase**. Use `-` between words. The following tags are mandatory
 
 |header|meaning|
 |---|---|
-| `Features` | Text with basic software functionality|
-| `Package parameters` | Markdown table with the list of all package parameters|
+| `Features` | Bullet list with basic software functionality|
+| `Package parameters` |  Bullet list with of all package parameters|
 | `Notes` | Bullet list with any special information to the user if any|
 
 ## 1.3 AU Script
