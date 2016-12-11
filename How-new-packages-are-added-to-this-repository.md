@@ -1,7 +1,7 @@
 The mission of this repository is to provide packages that are:
 
 * **Stable**  
-Current and earlier versions should generally work so you could depend on it.
+Current and earlier versions should generally work so you could depend on them. The most stable packages are those that are embedded (see [1.4.4](https://github.com/chocolatey/chocolatey-coreteampackages/wiki/Contributing-guidelines#114-no-binary-files-in-repository) guideline).
 * **High quality**  
 Packages should be resilient and should provide parametars if installer has them. 
 * **Free**  
