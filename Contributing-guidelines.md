@@ -231,3 +231,5 @@ Team doesn't think there is anything to fix here.
 The issue is unresolved - no feedback, no interest and it probably expired.
 - [Triaging](https://github.com/chocolatey/chocolatey-coreteampackages/issues?utf8=%E2%9C%93&q=label%3ATriaging%20)  
 Team is checking, confirming and measuring out the request.
+- [Pending closure](https://github.com/chocolatey/chocolatey-coreteampackages/labels/Pending%20closure)  
+The issue is approaching end of issue life time. This is annoucement that issue will soon get closed unless there is some new activity.
