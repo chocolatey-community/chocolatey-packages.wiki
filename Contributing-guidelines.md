@@ -28,13 +28,11 @@ Decide if package is **manual or automatic**. Generally, packages without vendor
 
 Both *package root directory* and  *nuspec file* should be named **the same as the package Id** with all lower letters. 
 
-### 1.1.4 No Binary files in repository
+### 1.1.4 Embededd package if allowed.
 
-Binary files can not be generally checked in into this repository because it will bloat it too much. 
+_Embedded_ packages include the packaged software directly in the nupkg instead of downloading it. Only tools that allow redistribution in their license can be embedded and such packages must include two additional files - `VERIFICATION.txt` and file with information about license.
 
-So called _embedded_ packages include the packaged software directly in the nupkg instead of downloading it. Only tools that allow redistribution in their license can be embedded and such packages must include two additional files - `VERIFICATION.txt` and file with information about license.
-
-The repository is ignoring binary files via `.gitignore`. Automatic packages use AU functions to produce correct package that includes binaries during automatic update procedure. See the following packages as an example: [qbittorent](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/qbittorrent), [less](https://github.com/majkinetor/au-packages/tree/master/less), [smplayer](https://github.com/majkinetor/au-packages/tree/master/smplayer).
+Binary files can not be generally checked in into this repository because it will bloat it too much.  The repository is ignoring binary files via `.gitignore`. Automatic packages use AU functions to produce correct package that includes binaries during automatic update procedure. See the following packages as an example: [qbittorent](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/qbittorrent), [less](https://github.com/majkinetor/au-packages/tree/master/less), [smplayer](https://github.com/majkinetor/au-packages/tree/master/smplayer).
 
 For software that explicitelly doesn't allow redistribution via adequate license the one may **contact the vendor**, ask for the redistribution rights and provide proof in the package in the form of:
 
