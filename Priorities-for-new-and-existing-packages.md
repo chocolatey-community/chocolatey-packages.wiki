@@ -16,4 +16,4 @@ To achieve above goals we are using the following priorities when adding new or 
 1. Freeware packages.
 1. Commercial packages with unrestricted trials.
 
-Of those, existing packages with higher number of users have prioritiy. 
+When packages have the same priorities, existing packages with higher number of users are considered more important. 
