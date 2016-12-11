@@ -226,7 +226,7 @@ Most of the labels are self describing, here are few that require explanation:
 - [Push required](https://github.com/chocolatey/chocolatey-coreteampackages/pulls?utf8=%E2%9C%93&q=label%3A%224%20-%20Push%20required%22%20)  
 Package is done when its pushed to community repository - If you fix the package source code and commit PR, the job is generally not over if its not pushed. Using AU package can be pushed with commit commands but sometimes its overseen.
 - [Wontfix](https://github.com/chocolatey/chocolatey-coreteampackages/issues?utf8=%E2%9C%93&q=label%3Awontfix%20)  
-Team doesn't think there is anything to fix here.
+Team doesn't think there is anything to fix here or that time required to fix it doesn't justify the benfit.
 - [Unresolved](https://github.com/chocolatey/chocolatey-coreteampackages/issues?utf8=%E2%9C%93&q=label%3AUnresolved%20)  
 The issue is unresolved - no feedback, no interest and it probably expired.
 - [Triaging](https://github.com/chocolatey/chocolatey-coreteampackages/issues?utf8=%E2%9C%93&q=label%3ATriaging%20)  
