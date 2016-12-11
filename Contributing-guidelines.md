@@ -28,7 +28,7 @@ Decide if package is **manual or automatic**. Generally, packages without vendor
 
 Both *package root directory* and  *nuspec file* should be named **the same as the package Id** with all lower letters. 
 
-### 1.1.4 Embededd package if allowed.
+### 1.1.4 Embed a package if allowed
 
 _Embedded_ packages include the packaged software directly in the nupkg instead of downloading it. Only tools that allow redistribution in their license can be embedded and such packages must include two additional files - `VERIFICATION.txt` and file with information about license.
 
