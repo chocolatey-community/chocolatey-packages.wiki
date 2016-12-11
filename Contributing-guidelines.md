@@ -54,7 +54,7 @@ If the package name ends with either `.install` or `.portable` those suffixes ma
 
 ### 1.1.6 Support multiple versions
 
-Packages should **support multiple versions** if possible - do not use URLs that are not version specific as they will install wrong version when user provides `--version` parameter to `choco install`. If this is not possible, add a note that package doesn't support multiple versions.
+Packages should **support multiple versions** if possible - do not use URLs that are not version specific with non-embedded packages as they will install wrong version when user provides `--version` parameter to `choco install`. If this is not possible, add a note that package doesn't support multiple versions.
 
 ### 1.1.7 Support multiple architectures
 
