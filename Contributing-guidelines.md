@@ -66,7 +66,11 @@ Packages should **support multiple versions** if possible - do not use URLs that
 
 ### 1.1.8 Clean code
 
+Remember, code is written for humans, not for computers. Otherwise we'd all write assembly. So it's better to be able to reason about code than it is to take shortcuts that make code harder to decipher.
+
 If you created custom helper functions put them all in the `helpers.ps1` to keep installer clean and understandable ([example](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/GoogleChrome/tools)).
+
+Use Aliases sparingly. Aliases are great for scripting or interactive use, but not for production code. They tend to make PowerShell harder to read, sometimes they are not available in all supported versions of PowerShell (Chocolatey supports PowerShell v2+), and someone can override aliases locally (explicitly or implicitly depending on what PowerShell modules are installed), which produces extremely hard to debug issues.
 
 Chocolatey extension [chocolatey-core.extension](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/extensions/chocolatey-core.extension) provides functions that can make the code even more understandable.
 
@@ -91,6 +95,10 @@ Without this, any version satisfies the dependency. That means unless someone up
 ### 1.1.12 Provide uninstaller only if needed
 
 Packages should have uninstaller if auto uninstall doesn't work.
+
+### 1.1.13 Ensure compatibility with PowerShell v2+
+
+Chocolatey supports PowerShell v2+ because it supports Windows 7+/Windows Server 2008+ (Windows Server 2003 is supported currently, but is deprecated and expected to be removed in a future version). Due to that, PowerShell v2 is expected to work when you run anything here.
 
 ## 1.2 Metadata
 
