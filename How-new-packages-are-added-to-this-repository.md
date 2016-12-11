@@ -1,5 +1,3 @@
-## Overview 
-
 The mission of this repository is to provide packages that are:
 
 * **Stable**  
