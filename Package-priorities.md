@@ -18,4 +18,4 @@ To achieve above goals we are using the following priorities when adding new or 
 
 When packages have the same priorities, software with higher number of users will generally be considered more important.
 
-Existing packages of the chocolatey user that no longer fit above principles will be unlisted. 
+Existing packages of the chocolatey user that no longer fit above principles will be unlisted, and will only continue to be updated when the original maintainer or a community member fixes the package.
