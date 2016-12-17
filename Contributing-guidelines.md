@@ -130,6 +130,10 @@ Keep tags **lowercase**. Use `-` between words. The following tags are mandatory
 | `Package parameters` |  Bullet list with of all package parameters|
 | `Notes` | Bullet list with any special information to the user if any|
 
+### 1.2.4 Add chocolatey among owners
+
+Keep any exisiting owners and add `chocolatey` user before all others. 
+
 ## 1.3 AU Script
 
 ### 1.3.1 Use `UseBasicParsing` [Optional]
