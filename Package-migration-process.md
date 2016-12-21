@@ -8,7 +8,7 @@ When migrating a package from an existing Chocolatey Package Repository, there a
     * If the _output folder is checked into the repository, delete the folder associated with the package.
   * Leave the icon used by the package in place, this will mean that old package versions will still have a valid URL.
 1. Create a PR to this repository for the package with the following notes:
-  * Collect all relevant package data and put it in the same directory. This should be a first commit, representing original package that was available when migration was started. In next commits move components to appropriate places and delete stuff that is not used any more.
+  * Collect all relevant package data and put it in this repositry. Without any changes make first commit. This represent original package from remote repository.
   * Following all guidelines listed [here](https://github.com/chocolatey/chocolatey-coreteampackages/wiki/Contributing-guidelines).
 1. Discuss with the existing maintainer if they want to remain a package maintainer.  If not, remove the maintainer from the nuspec file, and from chocolatey.org for that package.
 1. Add the chocolatey user as a maintainer in both the nuspec and on chocolatey.org.
