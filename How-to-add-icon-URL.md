@@ -15,7 +15,7 @@ You got two suggested options to add an icon to the the iconUrl element in the p
 ## Using PowerShell
 
 1. Download and save the icon in the icons folder.
-2. Run the following powershell script located in the [setup](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/setup) directory: `.\Update-IconUrl.ps1 packageName [-IconName optionalIconName]`
+2. Run the following powershell script located in the [setup](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/setup) directory: `.\scripts\Update-IconUrl.ps1 packageName [-IconName optionalIconName]`
 3. All done
 
 
