@@ -192,11 +192,13 @@ Updating icons also requires to update the commit hash in the iconUrl, otherwise
 
 Always __use UTF-8 without BOM__ for the `*.nuspec` and __UTF-8 with BOM__ for the `*.ps1` files. See [character encodings](https://chocolatey.org/docs/create-packages#character-encoding).
 
-### 2.2 Identation 
+### 2.2 Formatting
 
 * Indentation: 2 spaces.
 * Replace tabs with spaces.
 * Limit script files to 150 characters per line (except lines with URLs).
+* No trailing spaces
+* Empty line at the end of each file
 
 Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your favorite editor.
 
