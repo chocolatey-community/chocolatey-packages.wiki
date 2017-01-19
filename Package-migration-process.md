@@ -28,12 +28,12 @@ Currently the following packages have not been migrated to AU, any help in migra
 * [Ghostscript.app](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript.app)
 * [haali-media-splitter](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/haali-media-splitter)
 * [ietester](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/ietester)
-* [iTunes](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/iTunes)
+* [iTunes](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/iTunes) *PR Submitted*
 * [keepass-classic](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keepass-classic)
 * [keepassx](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keepassx)
 * [keyfinder](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keyfinder)
-* [kingsoft-office-free](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/kingsoft-office-free)
-* [libreoffice-help](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/libreoffice-help)
+* [kingsoft-office-free](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/kingsoft-office-free) *Should be deprecated in favor of upstream name change*
+* [libreoffice-help](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/libreoffice-help) *Should be deprecated in favor of upstream naming change `libreoffice-{still,fresh}-help`*
 * [nlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/nlite)
 * [no-ip-duc](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/no-ip-duc)
 * [ontopreplica](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/ontopreplica)
