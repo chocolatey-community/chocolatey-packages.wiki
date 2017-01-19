@@ -68,4 +68,4 @@ Currently the following packages have not been migrated to AU, any help in migra
 * [x2go](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/x2go)
 * [x-moto](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/x-moto)
 * [xpdf-utils](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/xpdf-utils)
-* [yumi](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/yumi)
+* [yumi](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/yumi) *PR Submitted*
