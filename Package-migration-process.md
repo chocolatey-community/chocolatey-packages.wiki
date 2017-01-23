@@ -23,7 +23,6 @@ Currently the following packages have not been migrated to AU, any help in migra
 * [bitdefender-usb-immunizer](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/bitdefender-usb-immunizer)
 * [cameyo](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/cameyo)
 * [djv](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/djv)
-* [flashplayerppapi](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/flashplayerppapi)
 * [Ghostscript](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript)
 * [Ghostscript.app](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript.app)
 * [haali-media-splitter](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/haali-media-splitter)
