@@ -57,7 +57,6 @@ Currently the following packages have not been migrated to AU, any help in migra
 * [sweet-home-3d](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/sweet-home-3d)
 * [testdisk-photorec](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/testdisk-photorec)
 * [texmaker](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/texmaker)
-* [tipp10](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/tipp10) *PR Submitted*
 * [tor-browser](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/tor-browser) *PR Submitted*
 * [tuniac](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/tuniac)
 * [universal-usb-installer](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/universal-usb-installer)
