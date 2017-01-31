@@ -42,7 +42,7 @@ Currently the following packages have not been migrated to AU, any help in migra
 * [partitionassistantlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/partitionassistantlite)
 * [partitionmasterfree](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/partitionmasterfree)
 * [patch-my-pc](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/patch-my-pc)
-* [picard](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/picard)
+* [picard](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/picard) *PR Submitted*
 * [pspp](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/pspp)
 * [pyhoca-gui](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/pyhoca-gui)
 * [python2-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python2-x86_32)
