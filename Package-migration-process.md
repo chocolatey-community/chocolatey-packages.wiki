@@ -21,7 +21,7 @@ When migrating a package from an existing Chocolatey Package Repository, there a
 Currently the following packages have not been migrated to AU, any help in migrating these packages will be greatly appreciated.
 
 * [bitdefender-usb-immunizer](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/bitdefender-usb-immunizer) *PR Submitted*
-* [cameyo](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/cameyo)
+* [cameyo](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/cameyo) *PR Submitted*
 * [djv](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/djv)
 * [Ghostscript](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript)
 * [Ghostscript.app](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript.app)
