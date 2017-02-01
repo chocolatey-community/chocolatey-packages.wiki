@@ -22,11 +22,11 @@ Currently the following packages have not been migrated to AU, any help in migra
 
 * [bitdefender-usb-immunizer](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/bitdefender-usb-immunizer) *PR Submitted*
 * [cameyo](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/cameyo) *PR Submitted*
-* [djv](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/djv)
+* [djv](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/djv) *PR Submitted*
 * [Ghostscript](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript)
 * [Ghostscript.app](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript.app)
 * [haali-media-splitter](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/haali-media-splitter)
-* [ietester](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/ietester)
+* [ietester](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/ietester) *PR Submitted*
 * [iTunes](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/iTunes) *PR Submitted*
 * [keepass-classic](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keepass-classic)
 * [keepassx](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keepassx)
