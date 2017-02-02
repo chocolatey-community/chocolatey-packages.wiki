@@ -20,13 +20,9 @@ When migrating a package from an existing Chocolatey Package Repository, there a
 
 Currently the following packages have not been migrated to AU, any help in migrating these packages will be greatly appreciated.
 
-* [bitdefender-usb-immunizer](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/bitdefender-usb-immunizer) *PR Submitted*
-* [cameyo](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/cameyo) *PR Submitted*
-* [djv](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/djv) *PR Submitted*
 * [Ghostscript](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript)
 * [Ghostscript.app](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript.app)
 * [haali-media-splitter](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/haali-media-splitter)
-* [ietester](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/ietester) *PR Submitted*
 * [iTunes](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/iTunes) *PR Submitted*
 * [keepass-classic](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keepass-classic)
 * [keepassx](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keepassx)
@@ -42,9 +38,7 @@ Currently the following packages have not been migrated to AU, any help in migra
 * [partitionassistantlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/partitionassistantlite)
 * [partitionmasterfree](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/partitionmasterfree)
 * [patch-my-pc](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/patch-my-pc)
-* [picard](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/picard) *PR Submitted*
 * [pspp](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/pspp)
-* [pyhoca-gui](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/pyhoca-gui) *PR Submitted*
 * [python2-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python2-x86_32)
 * [python3-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python3-x86_32)
 * [python-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python-x86_32)
