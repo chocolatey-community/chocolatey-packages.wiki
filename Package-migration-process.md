@@ -23,7 +23,6 @@ Currently the following packages have not been migrated to AU, any help in migra
 * [Ghostscript](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript)
 * [Ghostscript.app](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript.app)
 * [haali-media-splitter](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/haali-media-splitter)
-* [iTunes](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/iTunes) *PR Submitted*
 * [keepass-classic](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keepass-classic)
 * [keepassx](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keepassx)
 * [keyfinder](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keyfinder)
@@ -56,7 +55,6 @@ Currently the following packages have not been migrated to AU, any help in migra
 * [universal-usb-installer](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/universal-usb-installer)
 * [virtualdub](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/virtualdub)
 * [vp8-vfw](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/vp8-vfw)
-* [wesnoth](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/wesnoth)
 * [x2go](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/x2go)
 * [x-moto](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/x-moto)
 * [xpdf-utils](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/xpdf-utils)
