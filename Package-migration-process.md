@@ -29,14 +29,14 @@ Currently the following packages have not been migrated to AU, any help in migra
 * [kingsoft-office-free](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/kingsoft-office-free) *Should be deprecated in favor of upstream name change*
 * [libreoffice-help](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/libreoffice-help) *Should be deprecated in favor of upstream naming change `libreoffice-{still,fresh}-help`*
 * [nlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/nlite)
-* [no-ip-duc](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/no-ip-duc)
+* [no-ip-duc](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/no-ip-duc) *PR Submitted*
 * [ontopreplica](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/ontopreplica)
 * [OpenSSL.Light](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/OpenSSL.Light)
 * [PandaFreeAntivirus](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/PandaFreeAntivirus)
 * [partitionassistant](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/partitionassistant)
 * [partitionassistantlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/partitionassistantlite)
 * [partitionmasterfree](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/partitionmasterfree)
-* [patch-my-pc](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/patch-my-pc)
+* [patch-my-pc](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/patch-my-pc) *PR Submitted*
 * [pspp](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/pspp)
 * [python2-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python2-x86_32)
 * [python3-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python3-x86_32)
