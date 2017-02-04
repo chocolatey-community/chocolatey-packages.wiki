@@ -23,9 +23,9 @@ Currently the following packages have not been migrated to AU, any help in migra
 * [Ghostscript](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript)
 * [Ghostscript.app](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript.app)
 * [haali-media-splitter](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/haali-media-splitter)
-* [keepass-classic](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keepass-classic)
+* [keepass-classic](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keepass-classic) *PR Submitted*
 * [keepassx](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keepassx)
-* [keyfinder](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keyfinder)
+* [keyfinder](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keyfinder) *PR Submitted*
 * [kingsoft-office-free](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/kingsoft-office-free) *Should be deprecated in favor of upstream name change*
 * [libreoffice-help](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/libreoffice-help) *Should be deprecated in favor of upstream naming change `libreoffice-{still,fresh}-help`*
 * [nlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/nlite)
