@@ -1,5 +1,5 @@
 # Does Chocolatey support package [somepkg]?
-The odds are good that it already exists in the gallery, but if it doesn't, but the [Package Requests](https://github.com/chocolatey/chocolatey-package-requests/issues) repository is specifically for requesting new packages be added to the public gallery, and if you are a business that needs to have this done quickly, it is quite possible and very straightforward to build the package yourself.
+The odds are good that it already exists in the gallery, but if it doesn't the [Package Requests](https://github.com/chocolatey/chocolatey-package-requests/issues) repository is specifically for requesting new packages for the public gallery, and if you are a business that needs to have this done quickly, it is quite possible and very straightforward to build the package yourself.
 
 Ninite Pro supports ~115 programs and the free version a subset of these. Here we have the larger Pro list with the corresponding Chocolatey install command if available:
 
