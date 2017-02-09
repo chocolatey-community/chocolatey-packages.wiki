@@ -26,7 +26,7 @@ Decide if package is **manual or automatic**. Generally, packages without vendor
 
 ### 1.1.3 Naming
 
-Both *package root directory* and  *nuspec file* should be named **the same as the package Id** with all lower letters. 
+Both *package root directory* and  *nuspec file* should be named **the same as the package Id** with all lower letters. *This is only relevant for new packages, as changing casing on existing packages may have negative side effects*
 
 ### 1.1.4 Embed a package if allowed
 
