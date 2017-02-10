@@ -25,7 +25,7 @@ Currently the following packages have not been migrated to AU, any help in migra
 * [haali-media-splitter](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/haali-media-splitter)
 * [keepassx](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/keepassx)
 * [kingsoft-office-free](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/kingsoft-office-free) *Should be deprecated in favor of upstream name change*
-* [libreoffice-help](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/libreoffice-help) *Should be deprecated in favor of upstream naming change `libreoffice-{still,fresh}-help`*
+* [libreoffice-help](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/libreoffice-help) *Should be deprecated in favor of upstream naming change `libreoffice-{still,fresh}-help`* - PR Submitted
 * [nlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/nlite)
 * [ontopreplica](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/ontopreplica)
 * [OpenSSL.Light](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/OpenSSL.Light)
