@@ -102,7 +102,7 @@ Notepad++|Programmer's Editor 7.3.1|"Notepad++" | `choco install notepadplusplus
 NVDA|Screen Reader 2016.4|NVDA | `choco install nvda`
 Office|Microsoft Office 12 Standard (Trial Version)|Office | `choco install officeproplus2013`
 OneDrive|Online File Sync by Microsoft 17.3.6743.1212|OneDrive | `choco install onedrive`
-OpenOffice|Free Office Suite 4.1.3 (JRE recommended)|OpenOffice | `choco install <ComingSoon>`
+OpenOffice|Free Office Suite 4.1.3 (JRE recommended)|OpenOffice | `choco install openoffice`
 Opera|Alternative Browser 12.17|Opera | `choco install opera`
 Opera Chromium|Alternative Browser 42.0.2393.517|"Opera Chromium" | `choco install <Insecure>`
 Opera 12|Alternative Browser 12.17|"Opera 12" | `choco install <Insecure>`
