@@ -31,7 +31,6 @@ Currently the following packages have not been migrated to AU, any help in migra
 * [PandaFreeAntivirus](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/PandaFreeAntivirus)
 * [partitionassistant](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/partitionassistant)
 * [partitionassistantlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/partitionassistantlite)
-* [partitionmasterfree](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/partitionmasterfree)
 * [pspp](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/pspp)
 * [python2-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python2-x86_32)
 * [python3-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python3-x86_32)
