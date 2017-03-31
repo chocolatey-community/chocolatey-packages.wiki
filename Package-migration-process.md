@@ -20,9 +20,6 @@ When migrating a package from an existing Chocolatey Package Repository, there a
 
 Currently the following packages have not been migrated to AU, any help in migrating these packages will be greatly appreciated.
 
-* [Ghostscript](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript) *- PR Submitted*
-* [Ghostscript.app](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/Ghostscript.app) *- PR Submitted*
-* [haali-media-splitter](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/haali-media-splitter) *- PR Submitted*
 * [libreoffice-help](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/libreoffice-help) *Should be deprecated in favor of upstream naming change `libreoffice-{still,fresh}-help`* *- PR Submitted*
 * [nlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/nlite) **- Blocked, see https://github.com/chocolatey/choco/issues/1221**
 * [ontopreplica](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/ontopreplica)
