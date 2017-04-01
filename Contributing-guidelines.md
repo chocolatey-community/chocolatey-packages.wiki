@@ -67,7 +67,7 @@ Remember, code is written for humans, not for computers. Otherwise we'd all writ
 
 If you created custom helper functions put them all in the `helpers.ps1` to keep installer clean and understandable ([example](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/GoogleChrome/tools)).
 
-Use Aliases sparingly. Aliases are great for scripting or interactive use, but not for production code. They tend to make PowerShell harder to read, sometimes they are not available in all supported versions of PowerShell (Chocolatey supports PowerShell v2+), and someone can override aliases locally (explicitly or implicitly depending on what PowerShell modules are installed), which produces extremely hard to debug issues.
+Aliases sparingly. Do not use non default aliases. If you use aliases, limit it to the default aliases which are read-only (can not be modified by the user), well known, and will be supported in the future versions of Powershell.
 
 Chocolatey extension [chocolatey-core.extension](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/extensions/chocolatey-core.extension) provides functions that can make the code even more understandable.
 
