@@ -210,7 +210,7 @@ Keep the package source files clean and remove obsolete or outdated code and unn
 
 Good communiction is essential so please take a look at [etiquette](https://github.com/chocolatey/choco/blob/master/README.md#etiquette-regarding-communication) regarding it.
 
-### 3.1 Push request expires after 6 months
+### 3.1 Pull request expires after 6 months
 
 PRs that remain open for 6 months without any feedback may be closed with label [Unresolved](https://github.com/chocolatey/chocolatey-coreteampackages/issues?utf8=%E2%9C%93&q=label%3AUnresolved%20).
 
