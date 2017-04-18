@@ -1,6 +1,15 @@
-You got two suggested options to add an icon to the the iconUrl element in the package nuspec file.
+You got three suggested options to add an icon to the the iconUrl element in the package nuspec file.
 
 # Add the rawgit url to the package nuspec
+
+*NOTE: If the package do not have an icon, add the following somewhere in the package nuspec file `<!-- IconUrl: Skip check -->`*
+
+## Automatic
+1. Download and save the icon in the icons folder using the same file name as the package name (`.install`, `.portable` and `.commandline` suffixes can be excluded).
+2. Add and Commit the icon.
+3. Add an empty `<iconUrl></iconUrl>` element to the package nuspec file.
+4. Push the changes to the repository/Pull Request.
+5. When the package is updated, the icon url will be automatically generated and added to the package nuspec file.
 
 ## Manually
 
