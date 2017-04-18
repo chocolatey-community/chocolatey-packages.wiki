@@ -194,17 +194,12 @@ Updating icons also requires to update the commit hash in the iconUrl, otherwise
 
 Always __use UTF-8 without BOM__ for the `*.nuspec` and __UTF-8 with BOM__ for the `*.ps1` files. See [character encodings](https://chocolatey.org/docs/create-packages#character-encoding).
 
-### 2.2 Formatting
+### 2.2 Code style
 
-* Indentation: 2 spaces.
-* Replace tabs with spaces.
-* Limit script files to 150 characters per line (except lines with URLs).
-* No trailing spaces
-* Empty line at the end of each file
+Do not commit code with obvious styling problems such as irregular indentation levels, very long lines, too many comments, too much of empty lines etc.
 
-Consider installing the [EditorConfig](http://editorconfig.org/) plugin for your favorite editor.
-
-### 2.3 Comments
+The project contains [.editorconfig](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/.editorconfig) 
+ file that can be used with many editors via [EditorConfig](http://editorconfig.org/) plugins.
 
 Keep the package source files clean and remove obsolete or outdated code and unnecessary comments. Comment non-obvious code so that others can easily understand what it does.
 
