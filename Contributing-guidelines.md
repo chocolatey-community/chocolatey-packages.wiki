@@ -184,6 +184,8 @@ as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where yo
 Updating icons also requires to update the commit hash in the iconUrl, otherwise it will still point to the older version of the icon.
 
 * __NOTE:__ You can read more about how to get the commit hash, or automate the adding of an icon Url on "[[How to add Icon Url]]"
+* __WARNING:__  
+  If the packaged software do not provide an icon, add the following to the package metadata file: `<!-- IconUrl: Skip check -->`.
 
 
 # 2. Source Files
