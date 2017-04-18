@@ -18,7 +18,7 @@ All contributors should issue pull request containing single package. In special
 
 Conform with the [official package creation guidelines](https://chocolatey.org/docs/create-packages) and take a look at [quick start guide](https://chocolatey.org/docs/CreatePackagesQuickStart) on how to create packages.
 
-You shoould also know how to [deprecate a package](https://chocolatey.org/docs/how-to-deprecate-a-chocolatey-package).
+You should also know how to [deprecate a package](https://chocolatey.org/docs/how-to-deprecate-a-chocolatey-package).
 
 ### 1.1.2 Manual or automatic
 
@@ -59,7 +59,8 @@ Packages should **support multiple versions** if possible - do not use URLs that
 ### 1.1.7 Support multiple architectures
 
 * If the package doesn't support x64 bit version, do not use `url64bit` and related x64 parameters of `Install-ChocolateyPackage`.
-* if package is only x64, do not use `url` and related x32 parameters for future Windows Nano server compatibility.
+* If package is only x64, do not use `url` and related x32 parameters for future Windows Nano server compatibility.
+* If the same url is provided for both x64 bit and x32 bit versions, only use the `url` and the related parameters. Do not use `url64bit` and its related x64 bit parameters.
 
 ### 1.1.8 Clean code
 
@@ -76,11 +77,13 @@ Chocolatey extension [chocolatey-core.extension](https://github.com/chocolatey/c
 If the package uses [Install-ChocolateyPackage](https://github.com/chocolatey/choco/wiki/HelpersInstallChocolateyPackage)
 `softwareName` should be set to represent software _Display Name_ correctly. You can use [myuninstaller](https://chocolatey.org/packages/myuninst) package to quickly determine it. 
 
-This information will be used in the future to detect if software is already installed and for better synchronization of chocolatey with Programs and Features installations that were done outside of the chocolatey. 
+This information is used for the licensed edition of chocolatey to detect if the software is installed (Business edition) and when the software have been uninstalled (Pro edition).
 
 ### 1.1.10 Test locally
 
 Before pull request **make sure package can install and uninstall correctly** using the [chocolatey test environment](https://github.com/majkinetor/chocolatey-test-environment). It is used as a reference machine to prevent _it works on my computer syndrome_. AU function `Test-Package -Vagrant` can speed this up.
+
+_Although all PR's are tested on appveyor, all packages are expected to have been locally tested before the PR was submitted_
 
 ### 1.1.11 Dependency versions
 
