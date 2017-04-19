@@ -31,7 +31,6 @@ Currently the following packages have not been migrated to AU, any help in migra
 * [python2-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python2-x86_32)
 * [python3-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python3-x86_32)
 * [python-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python-x86_32)
-* [renamemaster](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/renamemaster)
 * [rukerneltool](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/rukerneltool)
 * [scite4autohotkey](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/manual/scite4autohotkey)
 * [scribus](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/scribus)
