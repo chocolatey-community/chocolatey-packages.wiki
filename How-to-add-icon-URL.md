@@ -1,3 +1,5 @@
+**NOTE: This section is deprecated. Icon is now handled automatically**
+
 You got three suggested options to add an icon to the the iconUrl element in the package nuspec file.
 
 # Add the rawgit url to the package nuspec
