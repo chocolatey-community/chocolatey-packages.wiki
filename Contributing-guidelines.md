@@ -1,4 +1,4 @@
-This repository presents **the latest and highest package standards**. Please read the following sections carefully.
+This repository presents **the latest and highest package standards**. Please read the following sections carefully, especially because some rules are enforced and if broken will fail the PR build.
 
 All contributors should issue pull request containing single package. In special cases multiple packages per PR can be allowed.
 
@@ -141,7 +141,7 @@ Keep any exisiting owners and add `chocolatey` user before all others.
 
 ### 1.2.5 Provide icon
 
-Icon for all packages are kept in the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/icons) folder in the repository root. Icons must be named the same as the package without using the suffixes (portable or install). When icon is added to this folder it will automatically be added to the nuspec and README.md that contains `<img>` tag.   
+Package icon must be commited to the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/icons) folder. Icons must be named the same as the package without using the suffixes (portable or install). When icon is added to this folder it will automatically be added to the nuspec file and README.md that contains `<img>` tag.   
 
 **NOTE**: If the packaged software do not provide an icon, add the following to the package metadata file: `<!-- IconUrl: Skip check -->`.
 
