@@ -143,10 +143,6 @@ When icon is added to this folder **it will automatically be set** in the _nuspe
 
 **NOTE**: If the packaged software do not provide an icon, add the following to the package metadata file: `<!-- IconUrl: Skip check -->`.
 
-### 1.2.6 Keep description in the README.md
-
-Descriptions for all packages are kept in README.md and automatically set in the _nuspec file_ for automatic packages via AU [updater](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/automatic/gom-player/update.ps1#L8).
-
 ## 1.3 AU Script
 
 ### 1.3.1 Use `UseBasicParsing` [Optional]
