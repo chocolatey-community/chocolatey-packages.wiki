@@ -1,4 +1,4 @@
-This repository presents **the latest and highest package standards**. Please read the following sections carefully, especially because some rules are enforced and if broken will fail the PR build.
+This repository presents **the latest and highest package standards**. Please read the following sections carefully, especially because some of the rules are enforced and if broken will fail the PR build.
 
 All contributors should issue pull request containing single package. In special cases multiple packages per PR can be allowed.
 
