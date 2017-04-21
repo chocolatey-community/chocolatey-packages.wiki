@@ -46,23 +46,17 @@ As an example take a look at the [balsamiqmockups3](https://chocolatey.org/packa
 
 **NOTE**: 150MB is the maximum size of the package. Larger tools must be downloaded from a vendor site or mirror.
 
-### 1.1.5 Provide icon
-
-Packages **must have an icon** if one is available. The icon must be named the same as the package and is placed in the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/icons) directory.
-
-If the package name ends with either `.install` or `.portable` those suffixes may be ignored in the icon name.
-
-### 1.1.6 Support multiple versions
+### 1.1.5 Support multiple versions
 
 Packages should **support multiple versions** if possible - do not use URLs that are not version specific with non-embedded packages as they will install wrong version when user provides `--version` parameter to `choco install`. If this is not possible, add a note that package doesn't support multiple versions.
 
-### 1.1.7 Support multiple architectures
+### 1.1.6 Support multiple architectures
 
 * If the package doesn't support x64 bit version, do not use `url64bit` and related x64 parameters of `Install-ChocolateyPackage`.
 * If package is only x64, do not use `url` and related x32 parameters for future Windows Nano server compatibility.
 * If the same url is provided for both x64 bit and x32 bit versions, only use the `url` and the related parameters. Do not use `url64bit` and its related x64 bit parameters.
 
-### 1.1.8 Clean code
+### 1.1.7 Clean code
 
 Remember, code is written for humans, not for computers. Otherwise we'd all write assembly. So it's better to be able to reason about code than it is to take shortcuts that make code harder to decipher.
 
@@ -72,31 +66,31 @@ Use aliases sparingly. If you use them, limit their use to the default aliases w
 
 Chocolatey extension [chocolatey-core.extension](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/extensions/chocolatey-core.extension) provides functions that can make the code even more understandable.
 
-### 1.1.9 Set `softwareName`
+### 1.1.8 Set `softwareName`
 
 If the package uses [Install-ChocolateyPackage](https://github.com/chocolatey/choco/wiki/HelpersInstallChocolateyPackage)
 `softwareName` should be set to represent software _Display Name_ correctly. You can use [myuninstaller](https://chocolatey.org/packages/myuninst) package to quickly determine it. 
 
 This information is used for the licensed edition of chocolatey to detect if the software is installed (Business edition) and when the software have been uninstalled (Pro edition).
 
-### 1.1.10 Test locally
+### 1.1.9 Test locally
 
 Before pull request **make sure package can install and uninstall correctly** using the [chocolatey test environment](https://github.com/majkinetor/chocolatey-test-environment). It is used as a reference machine to prevent _it works on my computer syndrome_. AU function `Test-Package -Vagrant` can speed this up.
 
 _Although all PR's are tested on appveyor, all packages are expected to have been locally tested before the PR was submitted_
 
-### 1.1.11 Dependency versions
+### 1.1.10 Dependency versions
 
 1. When taking a dependency **on an extension, specify the minimum version**.
 Without this, any version satisfies the dependency. That means unless someone upgrades the extension outside of their process or incidentally install some package that uses newer version explicitly set, it will not automatically upgrade to the latest version.
 1. When creating a dependency **for virtual package, use exact version** of the dependent package (.install or .portable) which should be the same as that of virtual package. 
 1. When taking a dependency on **anything else, specify minimum or exact version**.
 
-### 1.1.12 Provide uninstaller only if needed
+### 1.1.11 Provide uninstaller only if needed
 
 Packages should have uninstaller if auto uninstall doesn't work.
 
-### 1.1.13 Ensure compatibility with PowerShell v2+
+### 1.1.12 Ensure compatibility with PowerShell v2+
 
 Chocolatey supports PowerShell v2+ because it supports Windows 7+/Windows Server 2008+ (Windows Server 2003 is supported currently, but is deprecated and expected to be removed in a future version). Due to that, PowerShell v2 is expected to work when you run anything here.
 
@@ -141,9 +135,17 @@ Keep any exisiting owners and add `chocolatey` user before all others.
 
 ### 1.2.5 Provide icon
 
-Package icon must be commited to the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/icons) folder. Icons must be named the same as the package without using the suffixes (portable or install). When icon is added to this folder it will automatically be added to the nuspec file and README.md that contains `<img>` tag.   
+Packages **must have an icon** if one is available. The icon must be named the same as the package and is placed in the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/icons) directory.
+
+If the package name ends with either `.install` or `.portable` those suffixes may be ignored in the icon name.
+
+When icon is added to this folder **it will automatically be set** in the _nuspec file_ and README.md that contains `<img>` tag.   
 
 **NOTE**: If the packaged software do not provide an icon, add the following to the package metadata file: `<!-- IconUrl: Skip check -->`.
+
+### 1.2.6 Keep description in the README.md
+
+Descriptions for all packages are kept in README.md and automatically set in the _nuspec file_ for automatic packages via AU [updater](https://github.com/chocolatey/chocolatey-coreteampackages/blob/master/automatic/gom-player/update.ps1#L8).
 
 ## 1.3 AU Script
 
