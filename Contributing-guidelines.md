@@ -5,7 +5,7 @@ All contributors should issue pull request containing single package. In special
 ---
 
     [Packages](#1-packages)                                                                                 [Source Files](#2-source-files)    [Teamwork](#3-teamwork)  
-    [Basics](#11-basics) - [Metadata](#12-metadata) - [AU Script](#13-au-script) - [UI Automation](#14-ui-automation) - [Icons](#15-icons)  
+    [Basics](#11-basics) - [Metadata](#12-metadata) - [AU Script](#13-au-script) - [UI Automation](#14-ui-automation)
 
 
 ---
@@ -139,6 +139,12 @@ Description is maintained in the README.md file in the root of the package and a
 
 Keep any exisiting owners and add `chocolatey` user before all others. 
 
+## 1.2.5 Provide icon
+
+Icon for all packages are kept in the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/icons) folder in the repository root. Icons must be named the same as the package without using the suffixes (portable or install). When icon is added to this folder it will automatically be added to the nuspec and README.md that contains `<img>` tag.   
+
+**NOTE**: If the packaged software do not provide an icon, add the following to the package metadata file: `<!-- IconUrl: Skip check -->`.
+
 ## 1.3 AU Script
 
 ### 1.3.1 Use `UseBasicParsing` [Optional]
@@ -171,27 +177,6 @@ Script must work on every locale available for Windows, so be careful when using
 ### 1.4.2 Avoid brittle scripts
 
 Do not create brittle scripts that work only when user doesn't interfer. All script elements should be as precise as possible - for instance, instead of using [Send](https://autohotkey.com/docs/commands/Send.htm) function which will work correctly only if the desired window is active, use [ControlSend](https://autohotkey.com/docs/commands/ControlSend.htm) which doesn't require window activation or use [BlockInput](https://autohotkey.com/docs/commands/BlockInput.htm) for short period of time.
-
-## 1.5 Icons
-
-### 1.5.1 Follow the guidelines
-
-Follow the [package icon guidelines](https://chocolatey.org/docs/create-packages#package-icon-guidelines).
-
-### 1.5.2 Use commit hash
-
-Use 
-
-    https://cdn.rawgit.com/chocolatey/chocolatey-coreteampackages/{{commitHash}}/icons/{{packageID}}.{{fileExtension}}
-
-as iconUrl. Replace `{{commitHash}}` with the actual hash of the commit where you added the icon. This makes necessary that adding packages to the repository consists of at least two commits - one for adding the icon, and another for the iconUrl using the previous commit hash as part of the iconUrl.
-
-Updating icons also requires to update the commit hash in the iconUrl, otherwise it will still point to the older version of the icon.
-
-* __NOTE:__ You can read more about how to get the commit hash, or automate the adding of an icon Url on "[[How to add Icon Url]]"
-* __WARNING:__  
-  If the packaged software do not provide an icon, add the following to the package metadata file: `<!-- IconUrl: Skip check -->`.
-
 
 # 2. Source Files
 
