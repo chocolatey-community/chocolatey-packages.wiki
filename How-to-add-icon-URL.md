@@ -1,6 +1,6 @@
 ---
 
-**NOTE: This section is deprecated. Icon is now handled automatically**
+**NOTE: This section is deprecated and here for historical reasons. Icon is now handled automatically**
 
 ---
 
