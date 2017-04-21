@@ -139,7 +139,7 @@ Description is maintained in the README.md file in the root of the package and a
 
 Keep any exisiting owners and add `chocolatey` user before all others. 
 
-## 1.2.5 Provide icon
+### 1.2.5 Provide icon
 
 Icon for all packages are kept in the [icons](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/icons) folder in the repository root. Icons must be named the same as the package without using the suffixes (portable or install). When icon is added to this folder it will automatically be added to the nuspec and README.md that contains `<img>` tag.   
 
