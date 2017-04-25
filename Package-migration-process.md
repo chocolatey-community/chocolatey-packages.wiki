@@ -20,30 +20,23 @@ When migrating a package from an existing Chocolatey Package Repository, there a
 
 Currently the following packages have not been migrated to AU, any help in migrating these packages will be greatly appreciated.
 
-* [libreoffice-help](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/libreoffice-help) *Should be deprecated in favor of upstream naming change `libreoffice-{still,fresh}-help`* *- PR Submitted*
-* [nlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/nlite/automatic/nlite) **- Blocked, see https://github.com/chocolatey/choco/issues/1221**
-* [ontopreplica](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/ontopreplica)
-* [OpenSSL.Light](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/OpenSSL.Light)
-* [PandaFreeAntivirus](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/PandaFreeAntivirus)
-* ~[partitionassistant](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/partitionassistant)~ *- Removed from core team repository, and unlisted*
-* ~[partitionassistantlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/partitionassistantlite)~ *- Removed from core team repository, and unlisted*
-* [pspp](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/pspp)
-* [python2-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python2-x86_32)
-* [python3-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python3-x86_32)
-* [python-x86_32](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/python-x86_32)
-* [rukerneltool](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/rukerneltool)
-* [scite4autohotkey](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/manual/scite4autohotkey)
-* [scribus](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/scribus)
-* [secret-maryo-chronicles](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/secret-maryo-chronicles)
-* [sidesync](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/sidesync)
-* [sweet-home-3d](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/sweet-home-3d)
-* [testdisk-photorec](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/testdisk-photorec)
-* [texmaker](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/texmaker)
-* [tor-browser](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/tor-browser) *- PR Submitted*
-* ~[tuniac](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/tuniac)~ *- Removed from core team repository, and unlisted*
-* [universal-usb-installer](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/universal-usb-installer)
-* [virtualdub](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/virtualdub)
-* [vp8-vfw](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/vp8-vfw)
-* [x2go](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/x2go)
-* [x-moto](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/x-moto)
-* [xpdf-utils](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/xpdf-utils)
+# [libreoffice-help](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/libreoffice-help) *Should be deprecated in favor of upstream naming change `libreoffice-{still,fresh}-help`* *- PR Submitted*
+# [nlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/nlite/automatic/nlite) **- Blocked, see https://github.com/chocolatey/choco/issues/1221**
+# [ontopreplica](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/ontopreplica)
+# [PandaFreeAntivirus](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/PandaFreeAntivirus)
+# [pspp](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/pspp)
+# [rukerneltool](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/rukerneltool)
+# [scite4autohotkey](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/manual/scite4autohotkey)
+# [scribus](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/scribus)
+# [secret-maryo-chronicles](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/secret-maryo-chronicles)
+# [sidesync](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/sidesync)
+# [sweet-home-3d](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/sweet-home-3d)
+# [testdisk-photorec](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/testdisk-photorec)
+# [texmaker](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/texmaker)
+# [tor-browser](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/tor-browser) *- PR Submitted*
+# [universal-usb-installer](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/universal-usb-installer)
+# [virtualdub](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/virtualdub)
+# [vp8-vfw](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/vp8-vfw)
+# [x2go](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/x2go)
+# [x-moto](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/x-moto)
+# [xpdf-utils](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/xpdf-utils)
