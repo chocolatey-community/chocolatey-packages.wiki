@@ -22,7 +22,7 @@ Currently the following packages have not been migrated to AU, any help in migra
 
 1. [libreoffice-help](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/libreoffice-help) *Should be deprecated in favor of upstream naming change `libreoffice-{still,fresh}-help`* *- PR Submitted*
 1. [nlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/nlite/automatic/nlite) **- Blocked, see https://github.com/chocolatey/choco/issues/1221**
-1. [ontopreplica](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/ontopreplica)
+1. [ontopreplica](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/ontopreplica) *PR Submitted*
 1. [PandaFreeAntivirus](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/PandaFreeAntivirus)
 1. [pspp](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/pspp)
 1. [rukerneltool](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/rukerneltool)
