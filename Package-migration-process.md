@@ -14,29 +14,3 @@ When migrating a package from an existing Chocolatey Package Repository, there a
 1. Add the chocolatey user as a maintainer in both the nuspec and on chocolatey.org.
 1. Once the PR to the existing Chocolatey Package Repository has been merged, the PR to this repository can be merged.
 1. If there are existing issues/PR's on the existing package repository for the package being migrated, these should be transferred/linked to this repository, and worked on here.
-
-
-### Packages not migrated
-
-Currently the following packages have not been migrated to AU, any help in migrating these packages will be greatly appreciated.
-
-1. [libreoffice-help](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/libreoffice-help) *Should be deprecated in favor of upstream naming change `libreoffice-{still,fresh}-help`* *- PR Submitted*
-1. [nlite](https://github.com/chocolatey/chocolatey-coreteampackages/tree/nlite/automatic/nlite) **- Blocked, see https://github.com/chocolatey/choco/issues/1221**
-1. [ontopreplica](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/ontopreplica) *PR Submitted*
-1. [PandaFreeAntivirus](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/PandaFreeAntivirus)
-1. [pspp](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/pspp)
-1. [rukerneltool](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/rukerneltool)
-1. [scite4autohotkey](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/manual/scite4autohotkey)
-1. [scribus](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/scribus)
-1. [secret-maryo-chronicles](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/secret-maryo-chronicles)
-1. [sidesync](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/sidesync)
-1. [sweet-home-3d](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/sweet-home-3d)
-1. [testdisk-photorec](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/testdisk-photorec)
-1. [texmaker](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/texmaker)
-1. [tor-browser](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/tor-browser) *- PR Submitted*
-1. [universal-usb-installer](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/universal-usb-installer)
-1. [virtualdub](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/virtualdub)
-1. [vp8-vfw](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/vp8-vfw)
-1. [x2go](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/x2go)
-1. [x-moto](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/x-moto)
-1. [xpdf-utils](https://github.com/chocolatey/chocolatey-coreteampackages/tree/master/automatic/xpdf-utils)
