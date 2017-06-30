@@ -12,6 +12,6 @@ When migrating a package from an existing Chocolatey Package Repository, there a
     * Following all guidelines listed [here](https://github.com/chocolatey/chocolatey-coreteampackages/wiki/Contributing-guidelines).
 1. Discuss with the existing maintainer if they want to remain a package maintainer.  If not, remove the maintainer from the nuspec file, and from chocolatey.org for that package.
 1. Add the chocolatey user as a maintainer in both the nuspec and on chocolatey.org.
-1. Once the PR to the existing Chocolatey Package Repository has been merged, the PR to this repository can be merged. Allow maximum 2 weeks for response, after that period merge anyway.
+1. Once the PR to the existing Chocolatey Package Repository has been merged, the PR to this repository can be merged. Allow maximum **2 weeks** for response, after that period merge anyway.
 1. If there are existing issues/PR's on the existing package repository for the package being migrated, these should be transferred/linked to this repository, and worked on here.
 
