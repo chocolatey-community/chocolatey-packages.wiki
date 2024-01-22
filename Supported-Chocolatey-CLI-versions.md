@@ -7,7 +7,7 @@ When the date changes to October 19, 2023, the oldest supported version will be 
 
 Pre-Releases versions are not something we will support.
 
-The following table, updated on October 19th, 2023, shows the current status of supported Chocolatey CLI versions and when we will stop supporting these versions in this repository.
+The following table, updated on January, 22nd, 2024, shows the current status of supported Chocolatey CLI versions and when we will stop supporting these versions in this repository.
 
 |Version|Released  |Support Ends|
 |:-----:|:--------:|:----------:|
