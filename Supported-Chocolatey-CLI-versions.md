@@ -17,6 +17,5 @@ The following table, updated on January, 22nd, 2024, shows the current status of
 |2.0.0  |2023-05-31|2024-06-28  |
 |1.4.0  |2023-05-10|2024-05-30  |
 |1.3.0  |2023-02-15|2024-05-09  |
-|1.2.1  |2022-12-06|2024-02-14  |
 
 Any older versions are to be considered unsupported, and issues created for these versions may result in them being closed without a response.
