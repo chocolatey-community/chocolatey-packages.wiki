@@ -13,6 +13,5 @@ The following table, updated on August, 1st, 2024, shows the current status of s
 |:-----:|:--------:|:----------:|
 |2.3.0  |2024-06-05|    TBA     |
 |2.2.2  |2023-08-08|2025-06-04  |
-|2.2.0  |2023-07-26|2024-08-07  |
 
 Any older versions are to be considered unsupported, and issues created for these versions may result in them being closed without a response.
