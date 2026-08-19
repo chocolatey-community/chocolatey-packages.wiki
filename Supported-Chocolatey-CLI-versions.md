@@ -19,6 +19,5 @@ The following table, updated on Ma6 13th, 2026, shows the current status of supp
 |2.6.0  |2025-12-01|2027-03-17  |
 |2.5.1  |2025-09-03|2026-11-30  |
 |2.5.0  |2025-07-09|2026-09-02  |
-|2.4.3  |2025-02-27|2026-07-08  |
 
 Any older versions are to be considered unsupported, and issues created for these versions may result in them being closed without a response.
