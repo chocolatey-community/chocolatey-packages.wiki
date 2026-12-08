@@ -7,7 +7,7 @@ In this case, the supported versions would be both CLI 2.4.0 and 2.3.0, but once
 
 Pre-Releases versions are not something we will support.
 
-The following table, updated on Oct 30th, 2026, shows the current status of supported Chocolatey CLI versions and when we will stop supporting these versions in this repository.
+The following table, updated on Dec 9th, 2026, shows the current status of supported Chocolatey CLI versions and when we will stop supporting these versions in this repository.
 
 |Version|Released  |Support Ends|
 |:-----:|:--------:|:----------:|
