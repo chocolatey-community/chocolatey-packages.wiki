@@ -11,13 +11,13 @@ The following table, updated on Oct 30th, 2026, shows the current status of supp
 
 |Version|Released  |Support Ends|
 |:-----:|:--------:|:----------:|
-|2.7.5  |2026-10-28|    TBA     |
+|2.8.0  |2026-09-12|    TBA
+|2.7.5  |2026-10-28|2026-09-11  |
 |2.7.4  |2026-08-19|2027-10-27  |
 |2.7.3  |2026-06-10|2027-08-18  |
 |2.7.2  |2026-05-13|2027-06-09  |
 |2.7.1  |2026-04-01|2027-05-12  |
 |2.7.0  |2026-03-18|2027-03-31  |
 |2.6.0  |2025-12-01|2027-03-17  |
-|2.5.1  |2025-09-03|2026-11-30  |
 
 Any older versions are to be considered unsupported, and issues created for these versions may result in them being closed without a response.
